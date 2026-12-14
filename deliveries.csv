@@ -1,0 +1,109 @@
+Delivery ID,Order ID,Product ID,Product Name,Region,District,Delivery Date,Quantity Ordered,Quantity Delivered,Delivery Status,Trip ID
+DEL0001,SO0002,PR003,Solar Lantern,Coast,Kilifi,2025-03-28,21,21,Delivered,TR0085
+DEL0002,SO0006,PR007,LED Bulb 5W,Western,Kisumu,2025-12-26,6,6,Delivered,TR0086
+DEL0003,SO0007,PR018,Solar Lantern Battery,Central,Thika,2025-09-26,15,15,Delivered,TR0040
+DEL0004,SO0008,PR009,Improved Cookstove,Eastern,Meru,2025-04-26,7,4,Partial,TR0020
+DEL0005,SO0010,PR011,LPG Stove Single Burner,Coast,Kilifi,2025-01-26,18,11,Partial,TR0024
+DEL0006,SO0011,PR002,Solar Home System 40W,Nairobi,Nairobi,2025-11-26,24,15,Partial,TR0093
+DEL0007,SO0012,PR013,USB Charging Cable,Rift Valley,Nakuru,2025-09-05,9,9,Delivered,TR0096
+DEL0008,SO0013,PR004,Solar Panel 50W,Rift Valley,Eldoret,2025-05-11,16,16,Delivered,TR0061
+DEL0009,SO0014,PR015,Inverter 500W,Western,Kisumu,2025-07-20,8,5,Partial,TR0100
+DEL0010,SO0015,PR006,Rechargeable Battery 12V,Central,Thika,2025-10-04,14,12,Partial,TR0026
+DEL0011,SO0016,PR017,Cookstove Spare Parts Kit,Eastern,Meru,2025-03-24,21,21,Delivered,TR0062
+DEL0012,SO0018,PR019,Solar Home System 60W,Coast,Kilifi,2025-05-30,5,5,Delivered,TR0058
+DEL0013,SO0019,PR010,Institutional Cookstove,Nairobi,Nairobi,2025-03-24,18,18,Delivered,TR0058
+DEL0014,SO0020,PR001,Solar Home System 20W,Rift Valley,Nakuru,2025-01-24,13,13,Delivered,TR0065
+DEL0015,SO0021,PR012,LPG Hose & Regulator Set,Rift Valley,Eldoret,2025-05-10,13,13,Delivered,TR0029
+DEL0016,SO0023,PR014,Charge Controller 10A,Central,Thika,2025-03-23,6,6,Delivered,TR0061
+DEL0017,SO0024,PR005,Solar Panel 100W,Eastern,Meru,2025-03-19,24,17,Partial,TR0003
+DEL0018,SO0026,PR007,LED Bulb 5W,Coast,Kilifi,2025-10-15,21,21,Delivered,TR0037
+DEL0019,SO0027,PR018,Solar Lantern Battery,Nairobi,Nairobi,2025-06-06,9,9,Delivered,TR0054
+DEL0020,SO0028,PR009,Improved Cookstove,Rift Valley,Nakuru,2025-11-21,22,22,Delivered,TR0064
+DEL0021,SO0030,PR011,LPG Stove Single Burner,Western,Kisumu,2025-03-22,9,4,Partial,TR0031
+DEL0022,SO0033,PR004,Solar Panel 50W,Coast,Mombasa,2025-10-10,18,14,Partial,TR0082
+DEL0023,SO0034,PR015,Inverter 500W,Coast,Kilifi,2025-07-18,14,11,Partial,TR0031
+DEL0024,SO0036,PR017,Cookstove Spare Parts Kit,Rift Valley,Nakuru,2025-03-15,12,12,Delivered,TR0044
+DEL0025,SO0039,PR010,Institutional Cookstove,Central,Thika,2025-01-22,16,16,Delivered,TR0026
+DEL0026,SO0040,PR001,Solar Home System 20W,Eastern,Meru,2025-06-19,3,2,Partial,TR0033
+DEL0027,SO0041,PR012,LPG Hose & Regulator Set,Coast,Mombasa,2025-12-04,3,3,Delivered,TR0100
+DEL0028,SO0042,PR003,Solar Lantern,Coast,Kilifi,2025-12-06,3,3,Delivered,TR0048
+DEL0029,SO0043,PR014,Charge Controller 10A,Nairobi,Nairobi,2025-08-01,15,9,Partial,TR0064
+DEL0030,SO0044,PR005,Solar Panel 100W,Rift Valley,Nakuru,2025-09-21,24,12,Partial,TR0011
+DEL0031,SO0045,PR016,Solar Mounting Kit,Rift Valley,Eldoret,2025-11-10,15,7,Partial,TR0085
+DEL0032,SO0047,PR018,Solar Lantern Battery,Central,Thika,2025-09-01,7,3,Partial,TR0046
+DEL0033,SO0049,PR020,LED Tube Light 18W,Coast,Mombasa,2025-02-19,3,3,Delivered,TR0096
+DEL0034,SO0050,PR011,LPG Stove Single Burner,Coast,Kilifi,2025-04-03,23,23,Delivered,TR0078
+DEL0035,SO0051,PR002,Solar Home System 40W,Nairobi,Nairobi,2025-08-12,23,23,Delivered,TR0031
+DEL0036,SO0052,PR013,USB Charging Cable,Rift Valley,Nakuru,2025-07-11,22,18,Partial,TR0078
+DEL0037,SO0053,PR004,Solar Panel 50W,Rift Valley,Eldoret,2025-12-24,6,6,Delivered,TR0057
+DEL0038,SO0054,PR015,Inverter 500W,Western,Kisumu,2025-10-26,4,2,Partial,TR0032
+DEL0039,SO0055,PR006,Rechargeable Battery 12V,Central,Thika,2025-01-21,5,3,Partial,TR0016
+DEL0040,SO0056,PR017,Cookstove Spare Parts Kit,Eastern,Meru,2025-05-26,10,10,Delivered,TR0037
+DEL0041,SO0057,PR008,LED Bulb 9W,Coast,Mombasa,2025-09-13,24,24,Delivered,TR0010
+DEL0042,SO0058,PR019,Solar Home System 60W,Coast,Kilifi,2025-04-17,16,16,Delivered,TR0088
+DEL0043,SO0059,PR010,Institutional Cookstove,Nairobi,Nairobi,2025-12-16,12,8,Partial,TR0021
+DEL0044,SO0060,PR001,Solar Home System 20W,Rift Valley,Nakuru,2025-11-30,24,24,Delivered,TR0029
+DEL0045,SO0061,PR012,LPG Hose & Regulator Set,Rift Valley,Eldoret,2025-04-26,5,5,Delivered,TR0064
+DEL0046,SO0062,PR003,Solar Lantern,Western,Kisumu,2025-07-17,2,2,Delivered,TR0017
+DEL0047,SO0063,PR014,Charge Controller 10A,Central,Thika,2025-02-19,21,21,Delivered,TR0092
+DEL0048,SO0064,PR005,Solar Panel 100W,Eastern,Meru,2025-10-02,17,13,Partial,TR0017
+DEL0049,SO0065,PR016,Solar Mounting Kit,Coast,Mombasa,2025-12-01,12,8,Partial,TR0045
+DEL0050,SO0066,PR007,LED Bulb 5W,Coast,Kilifi,2025-10-30,6,6,Delivered,TR0017
+DEL0051,SO0067,PR018,Solar Lantern Battery,Nairobi,Nairobi,2025-09-20,15,15,Delivered,TR0020
+DEL0052,SO0068,PR009,Improved Cookstove,Rift Valley,Nakuru,2025-04-05,11,11,Delivered,TR0029
+DEL0053,SO0069,PR020,LED Tube Light 18W,Rift Valley,Eldoret,2025-09-30,13,13,Delivered,TR0026
+DEL0054,SO0070,PR011,LPG Stove Single Burner,Western,Kisumu,2025-10-22,22,22,Delivered,TR0039
+DEL0055,SO0072,PR013,USB Charging Cable,Eastern,Meru,2025-11-04,20,20,Delivered,TR0080
+DEL0056,SO0073,PR004,Solar Panel 50W,Coast,Mombasa,2025-07-12,21,21,Delivered,TR0004
+DEL0057,SO0074,PR015,Inverter 500W,Coast,Kilifi,2025-02-10,4,4,Delivered,TR0027
+DEL0058,SO0075,PR006,Rechargeable Battery 12V,Nairobi,Nairobi,2025-08-16,20,16,Partial,TR0038
+DEL0059,SO0076,PR017,Cookstove Spare Parts Kit,Rift Valley,Nakuru,2025-06-22,22,22,Delivered,TR0088
+DEL0060,SO0077,PR008,LED Bulb 9W,Rift Valley,Eldoret,2025-06-17,14,14,Delivered,TR0008
+DEL0061,SO0078,PR019,Solar Home System 60W,Western,Kisumu,2025-08-23,7,4,Partial,TR0078
+DEL0062,SO0080,PR001,Solar Home System 20W,Eastern,Meru,2025-07-31,13,13,Delivered,TR0072
+DEL0063,SO0081,PR012,LPG Hose & Regulator Set,Coast,Mombasa,2025-06-20,5,2,Partial,TR0032
+DEL0064,SO0082,PR003,Solar Lantern,Coast,Kilifi,2025-02-23,6,6,Delivered,TR0079
+DEL0065,SO0083,PR014,Charge Controller 10A,Nairobi,Nairobi,2025-05-15,15,15,Delivered,TR0093
+DEL0066,SO0084,PR005,Solar Panel 100W,Rift Valley,Nakuru,2025-04-14,12,10,Partial,TR0064
+DEL0067,SO0085,PR016,Solar Mounting Kit,Rift Valley,Eldoret,2025-09-16,11,11,Delivered,TR0065
+DEL0068,SO0086,PR007,LED Bulb 5W,Western,Kisumu,2025-05-11,16,8,Partial,TR0077
+DEL0069,SO0087,PR018,Solar Lantern Battery,Central,Thika,2025-12-23,22,22,Delivered,TR0002
+DEL0070,SO0088,PR009,Improved Cookstove,Eastern,Meru,2025-08-19,5,5,Delivered,TR0047
+DEL0071,SO0089,PR020,LED Tube Light 18W,Coast,Mombasa,2025-07-12,14,7,Partial,TR0025
+DEL0072,SO0090,PR011,LPG Stove Single Burner,Coast,Kilifi,2025-10-19,13,13,Delivered,TR0065
+DEL0073,SO0092,PR013,USB Charging Cable,Rift Valley,Nakuru,2025-03-11,5,3,Partial,TR0072
+DEL0074,SO0094,PR015,Inverter 500W,Western,Kisumu,2025-01-22,18,18,Delivered,TR0092
+DEL0075,SO0095,PR006,Rechargeable Battery 12V,Central,Thika,2025-09-13,12,6,Partial,TR0018
+DEL0076,SO0096,PR017,Cookstove Spare Parts Kit,Eastern,Meru,2025-11-19,12,12,Delivered,TR0079
+DEL0077,SO0098,PR019,Solar Home System 60W,Coast,Kilifi,2025-09-21,19,19,Delivered,TR0003
+DEL0078,SO0099,PR010,Institutional Cookstove,Nairobi,Nairobi,2025-07-01,13,9,Partial,TR0093
+DEL0079,SO0101,PR012,LPG Hose & Regulator Set,Rift Valley,Eldoret,2025-11-10,22,22,Delivered,TR0007
+DEL0080,SO0103,PR014,Charge Controller 10A,Central,Thika,2025-07-24,21,14,Partial,TR0015
+DEL0081,SO0104,PR005,Solar Panel 100W,Eastern,Meru,2025-01-21,8,8,Delivered,TR0020
+DEL0082,SO0106,PR007,LED Bulb 5W,Coast,Kilifi,2025-02-11,17,10,Partial,TR0062
+DEL0083,SO0107,PR018,Solar Lantern Battery,Nairobi,Nairobi,2025-07-21,18,18,Delivered,TR0069
+DEL0084,SO0110,PR011,LPG Stove Single Burner,Western,Kisumu,2025-06-01,9,9,Delivered,TR0039
+DEL0085,SO0111,PR002,Solar Home System 40W,Central,Thika,2025-04-28,11,11,Delivered,TR0045
+DEL0086,SO0112,PR013,USB Charging Cable,Eastern,Meru,2025-05-30,19,19,Delivered,TR0087
+DEL0087,SO0113,PR004,Solar Panel 50W,Coast,Mombasa,2025-07-31,19,19,Delivered,TR0019
+DEL0088,SO0114,PR015,Inverter 500W,Coast,Kilifi,2025-02-03,11,9,Partial,TR0033
+DEL0089,SO0115,PR006,Rechargeable Battery 12V,Nairobi,Nairobi,2025-04-26,17,11,Partial,TR0018
+DEL0090,SO0116,PR017,Cookstove Spare Parts Kit,Rift Valley,Nakuru,2025-11-22,5,5,Delivered,TR0007
+DEL0091,SO0117,PR008,LED Bulb 9W,Rift Valley,Eldoret,2025-10-05,23,11,Partial,TR0092
+DEL0092,SO0118,PR019,Solar Home System 60W,Western,Kisumu,2025-02-28,17,17,Delivered,TR0021
+DEL0093,SO0119,PR010,Institutional Cookstove,Central,Thika,2025-12-19,15,11,Partial,TR0037
+DEL0094,SO0120,PR001,Solar Home System 20W,Eastern,Meru,2025-06-04,12,12,Delivered,TR0074
+DEL0095,SO0121,PR012,LPG Hose & Regulator Set,Coast,Mombasa,2025-10-05,9,9,Delivered,TR0023
+DEL0096,SO0122,PR003,Solar Lantern,Coast,Kilifi,2025-08-07,3,3,Delivered,TR0038
+DEL0097,SO0125,PR016,Solar Mounting Kit,Rift Valley,Eldoret,2025-03-29,17,10,Partial,TR0015
+DEL0098,SO0126,PR007,LED Bulb 5W,Western,Kisumu,2025-04-09,12,6,Partial,TR0044
+DEL0099,SO0127,PR018,Solar Lantern Battery,Central,Thika,2025-10-26,11,11,Delivered,TR0082
+DEL0100,SO0128,PR009,Improved Cookstove,Eastern,Meru,2025-08-14,14,14,Delivered,TR0052
+DEL0101,SO0129,PR020,LED Tube Light 18W,Coast,Mombasa,2025-02-24,23,23,Delivered,TR0042
+DEL0102,SO0130,PR011,LPG Stove Single Burner,Coast,Kilifi,2025-01-19,9,5,Partial,TR0035
+DEL0103,SO0132,PR013,USB Charging Cable,Rift Valley,Nakuru,2025-12-10,10,7,Partial,TR0040
+DEL0104,SO0134,PR015,Inverter 500W,Western,Kisumu,2025-03-11,24,24,Delivered,TR0029
+DEL0105,SO0135,PR006,Rechargeable Battery 12V,Central,Thika,2025-03-21,9,9,Delivered,TR0096
+DEL0106,SO0137,PR008,LED Bulb 9W,Coast,Mombasa,2025-10-14,17,17,Delivered,TR0097
+DEL0107,SO0138,PR019,Solar Home System 60W,Coast,Kilifi,2025-02-22,21,14,Partial,TR0010
+DEL0108,SO0140,PR001,Solar Home System 20W,Rift Valley,Nakuru,2025-10-30,8,8,Delivered,TR0042
