@@ -1,0 +1,241 @@
+Forecast ID,Product ID,Product Name,Month,Region,Historical Demand,Forecast Demand,Actual Demand,Forecast Error (%)
+FC0001,PR001,Solar Home System 20W,January,Nairobi,112,125,112,10.4
+FC0002,PR001,Solar Home System 20W,February,Rift Valley,49,45,52,15.6
+FC0003,PR001,Solar Home System 20W,March,Rift Valley,31,27,22,18.5
+FC0004,PR001,Solar Home System 20W,April,Western,63,62,76,22.6
+FC0005,PR001,Solar Home System 20W,May,Central,88,101,78,22.8
+FC0006,PR001,Solar Home System 20W,June,Eastern,107,100,94,6.0
+FC0007,PR001,Solar Home System 20W,July,Coast,136,131,123,6.1
+FC0008,PR001,Solar Home System 20W,August,Coast,142,159,172,8.2
+FC0009,PR001,Solar Home System 20W,September,Nairobi,62,57,63,10.5
+FC0010,PR001,Solar Home System 20W,October,Rift Valley,35,41,49,19.5
+FC0011,PR001,Solar Home System 20W,November,Rift Valley,46,46,48,4.3
+FC0012,PR001,Solar Home System 20W,December,Western,132,123,115,6.5
+FC0013,PR002,Solar Home System 40W,January,Rift Valley,111,118,142,20.3
+FC0014,PR002,Solar Home System 40W,February,Rift Valley,53,54,54,0.0
+FC0015,PR002,Solar Home System 40W,March,Western,125,127,96,24.4
+FC0016,PR002,Solar Home System 40W,April,Central,100,88,106,20.5
+FC0017,PR002,Solar Home System 40W,May,Eastern,154,171,178,4.1
+FC0018,PR002,Solar Home System 40W,June,Coast,77,90,99,10.0
+FC0019,PR002,Solar Home System 40W,July,Coast,106,110,122,10.9
+FC0020,PR002,Solar Home System 40W,August,Nairobi,44,44,50,13.6
+FC0021,PR002,Solar Home System 40W,September,Rift Valley,143,141,155,9.9
+FC0022,PR002,Solar Home System 40W,October,Rift Valley,118,109,129,18.3
+FC0023,PR002,Solar Home System 40W,November,Western,33,29,36,24.1
+FC0024,PR002,Solar Home System 40W,December,Central,149,169,202,19.5
+FC0025,PR003,Solar Lantern,January,Rift Valley,62,56,56,0.0
+FC0026,PR003,Solar Lantern,February,Western,81,79,69,12.7
+FC0027,PR003,Solar Lantern,March,Central,149,141,152,7.8
+FC0028,PR003,Solar Lantern,April,Eastern,123,138,105,23.9
+FC0029,PR003,Solar Lantern,May,Coast,133,149,145,2.7
+FC0030,PR003,Solar Lantern,June,Coast,147,149,117,21.5
+FC0031,PR003,Solar Lantern,July,Nairobi,147,162,118,27.2
+FC0032,PR003,Solar Lantern,August,Rift Valley,123,123,127,3.3
+FC0033,PR003,Solar Lantern,September,Rift Valley,20,23,27,17.4
+FC0034,PR003,Solar Lantern,October,Western,97,111,115,3.6
+FC0035,PR003,Solar Lantern,November,Central,136,158,146,7.6
+FC0036,PR003,Solar Lantern,December,Eastern,33,37,44,18.9
+FC0037,PR004,Solar Panel 50W,January,Western,104,109,116,6.4
+FC0038,PR004,Solar Panel 50W,February,Central,141,154,142,7.8
+FC0039,PR004,Solar Panel 50W,March,Eastern,135,123,141,14.6
+FC0040,PR004,Solar Panel 50W,April,Coast,76,67,62,7.5
+FC0041,PR004,Solar Panel 50W,May,Coast,94,98,91,7.1
+FC0042,PR004,Solar Panel 50W,June,Nairobi,47,42,34,19.0
+FC0043,PR004,Solar Panel 50W,July,Rift Valley,55,62,70,12.9
+FC0044,PR004,Solar Panel 50W,August,Rift Valley,124,113,120,6.2
+FC0045,PR004,Solar Panel 50W,September,Western,68,62,74,19.4
+FC0046,PR004,Solar Panel 50W,October,Central,75,76,88,15.8
+FC0047,PR004,Solar Panel 50W,November,Eastern,106,97,92,5.2
+FC0048,PR004,Solar Panel 50W,December,Coast,51,57,55,3.5
+FC0049,PR005,Solar Panel 100W,January,Central,149,137,137,0.0
+FC0050,PR005,Solar Panel 100W,February,Eastern,155,171,176,2.9
+FC0051,PR005,Solar Panel 100W,March,Coast,130,147,146,0.7
+FC0052,PR005,Solar Panel 100W,April,Coast,150,167,205,22.8
+FC0053,PR005,Solar Panel 100W,May,Nairobi,64,70,55,21.4
+FC0054,PR005,Solar Panel 100W,June,Rift Valley,119,128,136,6.2
+FC0055,PR005,Solar Panel 100W,July,Rift Valley,102,105,98,6.7
+FC0056,PR005,Solar Panel 100W,August,Western,83,80,101,26.2
+FC0057,PR005,Solar Panel 100W,September,Central,95,97,77,20.6
+FC0058,PR005,Solar Panel 100W,October,Eastern,125,133,162,21.8
+FC0059,PR005,Solar Panel 100W,November,Coast,151,146,162,11.0
+FC0060,PR005,Solar Panel 100W,December,Coast,100,109,136,24.8
+FC0061,PR006,Rechargeable Battery 12V,January,Eastern,75,71,76,7.0
+FC0062,PR006,Rechargeable Battery 12V,February,Coast,94,102,126,23.5
+FC0063,PR006,Rechargeable Battery 12V,March,Coast,53,62,67,8.1
+FC0064,PR006,Rechargeable Battery 12V,April,Nairobi,65,67,74,10.4
+FC0065,PR006,Rechargeable Battery 12V,May,Rift Valley,102,111,127,14.4
+FC0066,PR006,Rechargeable Battery 12V,June,Rift Valley,142,150,187,24.7
+FC0067,PR006,Rechargeable Battery 12V,July,Western,126,136,166,22.1
+FC0068,PR006,Rechargeable Battery 12V,August,Central,156,151,180,19.2
+FC0069,PR006,Rechargeable Battery 12V,September,Eastern,23,24,18,25.0
+FC0070,PR006,Rechargeable Battery 12V,October,Coast,57,51,38,25.5
+FC0071,PR006,Rechargeable Battery 12V,November,Coast,88,97,79,18.6
+FC0072,PR006,Rechargeable Battery 12V,December,Nairobi,93,101,81,19.8
+FC0073,PR007,LED Bulb 5W,January,Coast,35,38,34,10.5
+FC0074,PR007,LED Bulb 5W,February,Coast,158,141,166,17.7
+FC0075,PR007,LED Bulb 5W,March,Nairobi,46,49,54,10.2
+FC0076,PR007,LED Bulb 5W,April,Rift Valley,77,85,88,3.5
+FC0077,PR007,LED Bulb 5W,May,Rift Valley,80,83,97,16.9
+FC0078,PR007,LED Bulb 5W,June,Western,93,101,75,25.7
+FC0079,PR007,LED Bulb 5W,July,Central,117,117,147,25.6
+FC0080,PR007,LED Bulb 5W,August,Eastern,100,117,88,24.8
+FC0081,PR007,LED Bulb 5W,September,Coast,84,79,95,20.3
+FC0082,PR007,LED Bulb 5W,October,Coast,133,150,185,23.3
+FC0083,PR007,LED Bulb 5W,November,Nairobi,114,126,129,2.4
+FC0084,PR007,LED Bulb 5W,December,Rift Valley,70,78,98,25.6
+FC0085,PR008,LED Bulb 9W,January,Coast,95,96,122,27.1
+FC0086,PR008,LED Bulb 9W,February,Nairobi,39,37,30,18.9
+FC0087,PR008,LED Bulb 9W,March,Rift Valley,151,138,103,25.4
+FC0088,PR008,LED Bulb 9W,April,Rift Valley,91,95,75,21.1
+FC0089,PR008,LED Bulb 9W,May,Western,85,75,74,1.3
+FC0090,PR008,LED Bulb 9W,June,Central,59,53,66,24.5
+FC0091,PR008,LED Bulb 9W,July,Eastern,33,37,40,8.1
+FC0092,PR008,LED Bulb 9W,August,Coast,97,100,104,4.0
+FC0093,PR008,LED Bulb 9W,September,Coast,111,100,112,12.0
+FC0094,PR008,LED Bulb 9W,October,Nairobi,154,146,120,17.8
+FC0095,PR008,LED Bulb 9W,November,Rift Valley,37,41,33,19.5
+FC0096,PR008,LED Bulb 9W,December,Rift Valley,159,166,128,22.9
+FC0097,PR009,Improved Cookstove,January,Nairobi,76,87,95,9.2
+FC0098,PR009,Improved Cookstove,February,Rift Valley,104,103,87,15.5
+FC0099,PR009,Improved Cookstove,March,Rift Valley,155,158,163,3.2
+FC0100,PR009,Improved Cookstove,April,Western,22,20,18,10.0
+FC0101,PR009,Improved Cookstove,May,Central,81,93,99,6.5
+FC0102,PR009,Improved Cookstove,June,Eastern,82,96,106,10.4
+FC0103,PR009,Improved Cookstove,July,Coast,102,101,118,16.8
+FC0104,PR009,Improved Cookstove,August,Coast,49,49,50,2.0
+FC0105,PR009,Improved Cookstove,September,Nairobi,92,82,83,1.2
+FC0106,PR009,Improved Cookstove,October,Rift Valley,115,119,120,0.8
+FC0107,PR009,Improved Cookstove,November,Rift Valley,144,129,158,22.5
+FC0108,PR009,Improved Cookstove,December,Western,69,67,51,23.9
+FC0109,PR010,Institutional Cookstove,January,Rift Valley,44,41,51,24.4
+FC0110,PR010,Institutional Cookstove,February,Rift Valley,157,163,175,7.4
+FC0111,PR010,Institutional Cookstove,March,Western,73,79,91,15.2
+FC0112,PR010,Institutional Cookstove,April,Central,128,145,121,16.6
+FC0113,PR010,Institutional Cookstove,May,Eastern,131,141,176,24.8
+FC0114,PR010,Institutional Cookstove,June,Coast,59,52,58,11.5
+FC0115,PR010,Institutional Cookstove,July,Coast,29,26,20,23.1
+FC0116,PR010,Institutional Cookstove,August,Nairobi,84,88,92,4.5
+FC0117,PR010,Institutional Cookstove,September,Rift Valley,78,90,85,5.6
+FC0118,PR010,Institutional Cookstove,October,Rift Valley,135,144,139,3.5
+FC0119,PR010,Institutional Cookstove,November,Western,24,24,19,20.8
+FC0120,PR010,Institutional Cookstove,December,Central,21,23,25,8.7
+FC0121,PR011,LPG Stove Single Burner,January,Rift Valley,31,34,26,23.5
+FC0122,PR011,LPG Stove Single Burner,February,Western,148,135,157,16.3
+FC0123,PR011,LPG Stove Single Burner,March,Central,97,103,90,12.6
+FC0124,PR011,LPG Stove Single Burner,April,Eastern,132,131,155,18.3
+FC0125,PR011,LPG Stove Single Burner,May,Coast,27,28,29,3.6
+FC0126,PR011,LPG Stove Single Burner,June,Coast,54,60,70,16.7
+FC0127,PR011,LPG Stove Single Burner,July,Nairobi,159,154,166,7.8
+FC0128,PR011,LPG Stove Single Burner,August,Rift Valley,96,104,128,23.1
+FC0129,PR011,LPG Stove Single Burner,September,Rift Valley,115,134,97,27.6
+FC0130,PR011,LPG Stove Single Burner,October,Western,56,51,37,27.5
+FC0131,PR011,LPG Stove Single Burner,November,Central,120,125,156,24.8
+FC0132,PR011,LPG Stove Single Burner,December,Eastern,98,92,104,13.0
+FC0133,PR012,LPG Hose & Regulator Set,January,Western,108,102,125,22.5
+FC0134,PR012,LPG Hose & Regulator Set,February,Central,151,139,114,18.0
+FC0135,PR012,LPG Hose & Regulator Set,March,Eastern,84,79,65,17.7
+FC0136,PR012,LPG Hose & Regulator Set,April,Coast,33,37,46,24.3
+FC0137,PR012,LPG Hose & Regulator Set,May,Coast,160,163,168,3.1
+FC0138,PR012,LPG Hose & Regulator Set,June,Nairobi,94,102,88,13.7
+FC0139,PR012,LPG Hose & Regulator Set,July,Rift Valley,70,77,76,1.3
+FC0140,PR012,LPG Hose & Regulator Set,August,Rift Valley,104,103,113,9.7
+FC0141,PR012,LPG Hose & Regulator Set,September,Western,80,73,78,6.8
+FC0142,PR012,LPG Hose & Regulator Set,October,Central,69,67,65,3.0
+FC0143,PR012,LPG Hose & Regulator Set,November,Eastern,98,107,86,19.6
+FC0144,PR012,LPG Hose & Regulator Set,December,Coast,113,127,160,26.0
+FC0145,PR013,USB Charging Cable,January,Central,63,56,48,14.3
+FC0146,PR013,USB Charging Cable,February,Eastern,76,83,90,8.4
+FC0147,PR013,USB Charging Cable,March,Coast,90,102,81,20.6
+FC0148,PR013,USB Charging Cable,April,Coast,104,119,117,1.7
+FC0149,PR013,USB Charging Cable,May,Nairobi,111,123,122,0.8
+FC0150,PR013,USB Charging Cable,June,Rift Valley,47,44,47,6.8
+FC0151,PR013,USB Charging Cable,July,Rift Valley,91,104,83,20.2
+FC0152,PR013,USB Charging Cable,August,Western,157,147,166,12.9
+FC0153,PR013,USB Charging Cable,September,Central,39,43,52,20.9
+FC0154,PR013,USB Charging Cable,October,Eastern,149,159,187,17.6
+FC0155,PR013,USB Charging Cable,November,Coast,123,137,115,16.1
+FC0156,PR013,USB Charging Cable,December,Coast,29,30,31,3.3
+FC0157,PR014,Charge Controller 10A,January,Eastern,158,161,186,15.5
+FC0158,PR014,Charge Controller 10A,February,Coast,113,113,138,22.1
+FC0159,PR014,Charge Controller 10A,March,Coast,94,86,86,0.0
+FC0160,PR014,Charge Controller 10A,April,Nairobi,43,43,43,0.0
+FC0161,PR014,Charge Controller 10A,May,Rift Valley,81,92,108,17.4
+FC0162,PR014,Charge Controller 10A,June,Rift Valley,62,69,55,20.3
+FC0163,PR014,Charge Controller 10A,July,Western,60,56,70,25.0
+FC0164,PR014,Charge Controller 10A,August,Central,57,63,62,1.6
+FC0165,PR014,Charge Controller 10A,September,Eastern,111,99,113,14.1
+FC0166,PR014,Charge Controller 10A,October,Coast,79,71,66,7.0
+FC0167,PR014,Charge Controller 10A,November,Coast,30,32,32,0.0
+FC0168,PR014,Charge Controller 10A,December,Nairobi,112,112,138,23.2
+FC0169,PR015,Inverter 500W,January,Coast,31,28,30,7.1
+FC0170,PR015,Inverter 500W,February,Coast,46,50,51,2.0
+FC0171,PR015,Inverter 500W,March,Nairobi,90,102,88,13.7
+FC0172,PR015,Inverter 500W,April,Rift Valley,159,167,155,7.2
+FC0173,PR015,Inverter 500W,May,Rift Valley,116,115,125,8.7
+FC0174,PR015,Inverter 500W,June,Western,39,40,37,7.5
+FC0175,PR015,Inverter 500W,July,Central,77,80,73,8.8
+FC0176,PR015,Inverter 500W,August,Eastern,108,111,110,0.9
+FC0177,PR015,Inverter 500W,September,Coast,21,22,18,18.2
+FC0178,PR015,Inverter 500W,October,Coast,62,59,59,0.0
+FC0179,PR015,Inverter 500W,November,Nairobi,91,86,71,17.4
+FC0180,PR015,Inverter 500W,December,Rift Valley,112,119,140,17.6
+FC0181,PR016,Solar Mounting Kit,January,Coast,78,78,71,9.0
+FC0182,PR016,Solar Mounting Kit,February,Nairobi,49,50,49,2.0
+FC0183,PR016,Solar Mounting Kit,March,Rift Valley,73,77,83,7.8
+FC0184,PR016,Solar Mounting Kit,April,Rift Valley,125,111,83,25.2
+FC0185,PR016,Solar Mounting Kit,May,Western,61,56,56,0.0
+FC0186,PR016,Solar Mounting Kit,June,Central,57,51,44,13.7
+FC0187,PR016,Solar Mounting Kit,July,Eastern,66,68,64,5.9
+FC0188,PR016,Solar Mounting Kit,August,Coast,24,27,30,11.1
+FC0189,PR016,Solar Mounting Kit,September,Coast,92,107,90,15.9
+FC0190,PR016,Solar Mounting Kit,October,Nairobi,140,160,130,18.8
+FC0191,PR016,Solar Mounting Kit,November,Rift Valley,125,133,155,16.5
+FC0192,PR016,Solar Mounting Kit,December,Rift Valley,66,70,70,0.0
+FC0193,PR017,Cookstove Spare Parts Kit,January,Nairobi,62,68,62,8.8
+FC0194,PR017,Cookstove Spare Parts Kit,February,Rift Valley,136,144,109,24.3
+FC0195,PR017,Cookstove Spare Parts Kit,March,Rift Valley,116,115,90,21.7
+FC0196,PR017,Cookstove Spare Parts Kit,April,Western,71,74,91,23.0
+FC0197,PR017,Cookstove Spare Parts Kit,May,Central,127,143,151,5.6
+FC0198,PR017,Cookstove Spare Parts Kit,June,Eastern,65,66,70,6.1
+FC0199,PR017,Cookstove Spare Parts Kit,July,Coast,29,33,34,3.0
+FC0200,PR017,Cookstove Spare Parts Kit,August,Coast,50,45,49,8.9
+FC0201,PR017,Cookstove Spare Parts Kit,September,Nairobi,158,178,218,22.5
+FC0202,PR017,Cookstove Spare Parts Kit,October,Rift Valley,130,135,125,7.4
+FC0203,PR017,Cookstove Spare Parts Kit,November,Rift Valley,31,34,33,2.9
+FC0204,PR017,Cookstove Spare Parts Kit,December,Western,143,160,149,6.9
+FC0205,PR018,Solar Lantern Battery,January,Rift Valley,45,45,39,13.3
+FC0206,PR018,Solar Lantern Battery,February,Rift Valley,79,91,70,23.1
+FC0207,PR018,Solar Lantern Battery,March,Western,159,159,131,17.6
+FC0208,PR018,Solar Lantern Battery,April,Central,21,22,17,22.7
+FC0209,PR018,Solar Lantern Battery,May,Eastern,21,21,18,14.3
+FC0210,PR018,Solar Lantern Battery,June,Coast,100,100,78,22.0
+FC0211,PR018,Solar Lantern Battery,July,Coast,129,139,120,13.7
+FC0212,PR018,Solar Lantern Battery,August,Nairobi,157,158,146,7.6
+FC0213,PR018,Solar Lantern Battery,September,Rift Valley,90,106,100,5.7
+FC0214,PR018,Solar Lantern Battery,October,Rift Valley,72,72,83,15.3
+FC0215,PR018,Solar Lantern Battery,November,Western,143,134,138,3.0
+FC0216,PR018,Solar Lantern Battery,December,Central,143,137,122,10.9
+FC0217,PR019,Solar Home System 60W,January,Rift Valley,108,120,113,5.8
+FC0218,PR019,Solar Home System 60W,February,Western,55,63,69,9.5
+FC0219,PR019,Solar Home System 60W,March,Central,78,79,88,11.4
+FC0220,PR019,Solar Home System 60W,April,Eastern,61,56,56,0.0
+FC0221,PR019,Solar Home System 60W,May,Coast,106,119,127,6.7
+FC0222,PR019,Solar Home System 60W,June,Coast,33,31,39,25.8
+FC0223,PR019,Solar Home System 60W,July,Nairobi,21,24,28,16.7
+FC0224,PR019,Solar Home System 60W,August,Rift Valley,140,162,156,3.7
+FC0225,PR019,Solar Home System 60W,September,Rift Valley,36,35,32,8.6
+FC0226,PR019,Solar Home System 60W,October,Western,29,32,40,25.0
+FC0227,PR019,Solar Home System 60W,November,Central,122,130,132,1.5
+FC0228,PR019,Solar Home System 60W,December,Eastern,34,40,47,17.5
+FC0229,PR020,LED Tube Light 18W,January,Western,146,148,123,16.9
+FC0230,PR020,LED Tube Light 18W,February,Central,152,147,109,25.9
+FC0231,PR020,LED Tube Light 18W,March,Eastern,150,155,132,14.8
+FC0232,PR020,LED Tube Light 18W,April,Coast,63,68,63,7.4
+FC0233,PR020,LED Tube Light 18W,May,Coast,20,23,18,21.7
+FC0234,PR020,LED Tube Light 18W,June,Nairobi,90,100,92,8.0
+FC0235,PR020,LED Tube Light 18W,July,Rift Valley,121,121,101,16.5
+FC0236,PR020,LED Tube Light 18W,August,Rift Valley,23,25,19,24.0
+FC0237,PR020,LED Tube Light 18W,September,Western,43,45,51,13.3
+FC0238,PR020,LED Tube Light 18W,October,Central,109,107,126,17.8
+FC0239,PR020,LED Tube Light 18W,November,Eastern,77,82,68,17.1
+FC0240,PR020,LED Tube Light 18W,December,Coast,123,129,112,13.2

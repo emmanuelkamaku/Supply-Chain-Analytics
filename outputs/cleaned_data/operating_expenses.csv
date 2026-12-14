@@ -1,0 +1,181 @@
+Expense ID,Expense Date,Financial Year,Month,Cost Category,Description,Actual Amount (KES),Payment Status,Voucher Reference
+EXP0001,2025-01-06,2025,January,Procurement,Office operations,39212.6,Approved,VCH-00001
+EXP0002,2025-01-23,2025,January,Field Operations,Warehouse rent and utilities,10491.57,Pending,VCH-00002
+EXP0003,2025-03-12,2025,March,Warehouse,Field travel,6186.93,Paid,VCH-00003
+EXP0004,2025-06-06,2025,June,Administration,Supplier payment,38200.11,Approved,VCH-00004
+EXP0005,2025-11-25,2025,November,Warehouse,Stock handling,31176.54,Approved,VCH-00005
+EXP0006,2025-11-01,2025,November,Procurement,Stock handling,30296.07,Approved,VCH-00006
+EXP0007,2025-02-17,2025,February,Transport,Office operations,25950.34,Paid,VCH-00007
+EXP0008,2025-01-04,2025,January,Administration,Packaging and loading,16071.18,Paid,VCH-00008
+EXP0009,2025-08-03,2025,August,Procurement,Fuel and vehicle costs,11543.4,Paid,VCH-00009
+EXP0010,2025-06-05,2025,June,Warehouse,Packaging and loading,37299.07,Paid,VCH-00010
+EXP0011,2025-11-17,2025,November,Administration,Supplier payment,8142.7,Paid,VCH-00011
+EXP0012,2025-08-21,2025,August,Warehouse,Warehouse rent and utilities,31036.07,Approved,VCH-00012
+EXP0013,2025-10-07,2025,October,Administration,Fuel and vehicle costs,19974.16,Paid,VCH-00013
+EXP0014,2025-03-13,2025,March,Procurement,Repairs and maintenance,25788.17,Approved,VCH-00014
+EXP0015,2025-06-21,2025,June,Transport,Fuel and vehicle costs,12287.56,Paid,VCH-00015
+EXP0016,2025-09-20,2025,September,Inventory Control,Field travel,26200.31,Paid,VCH-00016
+EXP0017,2025-11-20,2025,November,Warehouse,Stock handling,10615.11,Approved,VCH-00017
+EXP0018,2025-05-26,2025,May,Administration,Stock handling,4655.48,Approved,VCH-00018
+EXP0019,2025-07-21,2025,July,Procurement,Fuel and vehicle costs,12022.73,Paid,VCH-00019
+EXP0020,2025-06-28,2025,June,Warehouse,Packaging and loading,7713.32,Pending,VCH-00020
+EXP0021,2025-09-16,2025,September,Administration,Fuel and vehicle costs,9324.43,Paid,VCH-00021
+EXP0022,2025-10-07,2025,October,Procurement,Supplier payment,3044.84,Paid,VCH-00022
+EXP0023,2025-07-23,2025,July,Inventory Control,Packaging and loading,13816.27,Approved,VCH-00023
+EXP0024,2025-12-18,2025,December,Field Operations,Warehouse rent and utilities,5755.9,Pending,VCH-00024
+EXP0025,2025-02-07,2025,February,Warehouse,Warehouse rent and utilities,5621.35,Pending,VCH-00025
+EXP0026,2025-07-27,2025,July,Inventory Control,Fuel and vehicle costs,27554.62,Pending,VCH-00026
+EXP0027,2025-12-28,2025,December,Field Operations,Stock handling,31333.36,Paid,VCH-00027
+EXP0028,2025-04-04,2025,April,Procurement,Office operations,39022.8,Paid,VCH-00028
+EXP0029,2025-05-24,2025,May,Administration,Warehouse rent and utilities,31796.89,Paid,VCH-00029
+EXP0030,2025-01-01,2025,January,Administration,Warehouse rent and utilities,7919.87,Approved,VCH-00030
+EXP0031,2025-06-27,2025,June,Inventory Control,Field travel,22930.3,Paid,VCH-00031
+EXP0032,2025-06-28,2025,June,Transport,Field travel,32116.17,Paid,VCH-00032
+EXP0033,2025-01-09,2025,January,Warehouse,Fuel and vehicle costs,34380.76,Pending,VCH-00033
+EXP0034,2025-12-16,2025,December,Inventory Control,Office operations,27287.55,Pending,VCH-00034
+EXP0035,2025-01-06,2025,January,Field Operations,Repairs and maintenance,36444.71,Paid,VCH-00035
+EXP0036,2025-05-22,2025,May,Procurement,Fuel and vehicle costs,37823.6,Paid,VCH-00036
+EXP0037,2025-12-28,2025,December,Inventory Control,Supplier payment,2601.46,Paid,VCH-00037
+EXP0038,2025-01-05,2025,January,Field Operations,Warehouse rent and utilities,16877.07,Paid,VCH-00038
+EXP0039,2025-09-14,2025,September,Administration,Stock handling,31756.3,Pending,VCH-00039
+EXP0040,2025-04-11,2025,April,Field Operations,Field travel,38676.26,Paid,VCH-00040
+EXP0041,2025-10-22,2025,October,Warehouse,Supplier payment,7216.34,Paid,VCH-00041
+EXP0042,2025-04-13,2025,April,Inventory Control,Fuel and vehicle costs,41265.85,Approved,VCH-00042
+EXP0043,2025-05-18,2025,May,Warehouse,Office operations,15428.39,Paid,VCH-00043
+EXP0044,2025-06-26,2025,June,Transport,Field travel,14018.01,Paid,VCH-00044
+EXP0045,2025-08-16,2025,August,Warehouse,Stock handling,25871.79,Paid,VCH-00045
+EXP0046,2025-03-01,2025,March,Procurement,Stock handling,39329.7,Pending,VCH-00046
+EXP0047,2025-11-11,2025,November,Administration,Supplier payment,37149.35,Approved,VCH-00047
+EXP0048,2025-12-07,2025,December,Administration,Stock handling,14646.67,Approved,VCH-00048
+EXP0049,2025-08-05,2025,August,Procurement,Field travel,40916.09,Paid,VCH-00049
+EXP0050,2025-01-17,2025,January,Transport,Packaging and loading,37942.86,Pending,VCH-00050
+EXP0051,2025-08-04,2025,August,Administration,Warehouse rent and utilities,5853.65,Approved,VCH-00051
+EXP0052,2025-02-14,2025,February,Inventory Control,Warehouse rent and utilities,24928.92,Paid,VCH-00052
+EXP0053,2025-05-26,2025,May,Warehouse,Packaging and loading,36111.09,Pending,VCH-00053
+EXP0054,2025-06-03,2025,June,Field Operations,Stock handling,13242.26,Paid,VCH-00054
+EXP0055,2025-10-06,2025,October,Procurement,Office operations,8638.72,Approved,VCH-00055
+EXP0056,2025-06-12,2025,June,Field Operations,Stock handling,7269.1,Approved,VCH-00056
+EXP0057,2025-05-04,2025,May,Field Operations,Fuel and vehicle costs,12967.81,Paid,VCH-00057
+EXP0058,2025-11-23,2025,November,Warehouse,Supplier payment,35142.27,Paid,VCH-00058
+EXP0059,2025-06-08,2025,June,Transport,Repairs and maintenance,6102.91,Approved,VCH-00059
+EXP0060,2025-09-09,2025,September,Procurement,Warehouse rent and utilities,29248.74,Paid,VCH-00060
+EXP0061,2025-07-18,2025,July,Field Operations,Stock handling,24460.17,Paid,VCH-00061
+EXP0062,2025-08-05,2025,August,Procurement,Fuel and vehicle costs,34253.92,Paid,VCH-00062
+EXP0063,2025-01-27,2025,January,Transport,Packaging and loading,7663.25,Pending,VCH-00063
+EXP0064,2025-11-03,2025,November,Administration,Field travel,39534.21,Paid,VCH-00064
+EXP0065,2025-01-21,2025,January,Procurement,Office operations,10311.14,Paid,VCH-00065
+EXP0066,2025-02-15,2025,February,Warehouse,Supplier payment,7339.84,Paid,VCH-00066
+EXP0067,2025-10-13,2025,October,Field Operations,Office operations,34956.57,Paid,VCH-00067
+EXP0068,2025-07-12,2025,July,Administration,Stock handling,19353.23,Paid,VCH-00068
+EXP0069,2025-05-05,2025,May,Warehouse,Supplier payment,20117.45,Paid,VCH-00069
+EXP0070,2025-11-18,2025,November,Warehouse,Office operations,22206.22,Paid,VCH-00070
+EXP0071,2025-02-14,2025,February,Warehouse,Stock handling,17629.1,Paid,VCH-00071
+EXP0072,2025-11-13,2025,November,Inventory Control,Repairs and maintenance,33896.43,Approved,VCH-00072
+EXP0073,2025-09-19,2025,September,Field Operations,Repairs and maintenance,16089.35,Approved,VCH-00073
+EXP0074,2025-05-20,2025,May,Transport,Stock handling,3529.49,Paid,VCH-00074
+EXP0075,2025-05-16,2025,May,Procurement,Repairs and maintenance,34441.83,Paid,VCH-00075
+EXP0076,2025-03-08,2025,March,Procurement,Field travel,12290.35,Paid,VCH-00076
+EXP0077,2025-04-26,2025,April,Inventory Control,Packaging and loading,35936.95,Pending,VCH-00077
+EXP0078,2025-03-11,2025,March,Transport,Repairs and maintenance,11843.77,Paid,VCH-00078
+EXP0079,2025-12-19,2025,December,Administration,Warehouse rent and utilities,16391.44,Paid,VCH-00079
+EXP0080,2025-08-16,2025,August,Inventory Control,Supplier payment,14707.6,Paid,VCH-00080
+EXP0081,2025-01-01,2025,January,Transport,Office operations,26265.68,Paid,VCH-00081
+EXP0082,2025-06-05,2025,June,Inventory Control,Repairs and maintenance,10457.84,Paid,VCH-00082
+EXP0083,2025-06-19,2025,June,Procurement,Warehouse rent and utilities,3365.56,Paid,VCH-00083
+EXP0084,2025-09-12,2025,September,Warehouse,Packaging and loading,40442.07,Paid,VCH-00084
+EXP0085,2025-06-06,2025,June,Warehouse,Packaging and loading,15242.83,Approved,VCH-00085
+EXP0086,2025-11-18,2025,November,Warehouse,Repairs and maintenance,9381.01,Paid,VCH-00086
+EXP0087,2025-11-13,2025,November,Inventory Control,Field travel,34670.94,Pending,VCH-00087
+EXP0088,2025-03-23,2025,March,Transport,Packaging and loading,31288.82,Paid,VCH-00088
+EXP0089,2025-03-26,2025,March,Inventory Control,Stock handling,15069.57,Paid,VCH-00089
+EXP0090,2025-08-03,2025,August,Transport,Stock handling,15581.15,Pending,VCH-00090
+EXP0091,2025-06-03,2025,June,Transport,Repairs and maintenance,27629.38,Approved,VCH-00091
+EXP0092,2025-01-23,2025,January,Warehouse,Fuel and vehicle costs,10782.53,Pending,VCH-00092
+EXP0093,2025-05-02,2025,May,Procurement,Packaging and loading,30956.34,Approved,VCH-00093
+EXP0094,2025-12-14,2025,December,Field Operations,Office operations,40779.52,Approved,VCH-00094
+EXP0095,2025-06-27,2025,June,Inventory Control,Office operations,17326.23,Paid,VCH-00095
+EXP0096,2025-03-28,2025,March,Field Operations,Supplier payment,5411.52,Pending,VCH-00096
+EXP0097,2025-01-04,2025,January,Warehouse,Fuel and vehicle costs,12814.54,Pending,VCH-00097
+EXP0098,2025-03-03,2025,March,Field Operations,Fuel and vehicle costs,8855.73,Pending,VCH-00098
+EXP0099,2025-10-23,2025,October,Inventory Control,Supplier payment,37782.43,Approved,VCH-00099
+EXP0100,2025-11-14,2025,November,Transport,Warehouse rent and utilities,26489.05,Paid,VCH-00100
+EXP0101,2025-02-07,2025,February,Warehouse,Packaging and loading,10619.24,Pending,VCH-00101
+EXP0102,2025-11-04,2025,November,Warehouse,Supplier payment,14247.33,Approved,VCH-00102
+EXP0103,2025-10-05,2025,October,Inventory Control,Supplier payment,35674.25,Pending,VCH-00103
+EXP0104,2025-01-27,2025,January,Field Operations,Office operations,5961.32,Paid,VCH-00104
+EXP0105,2025-02-21,2025,February,Procurement,Field travel,10674.64,Paid,VCH-00105
+EXP0106,2025-08-13,2025,August,Procurement,Office operations,14679.96,Approved,VCH-00106
+EXP0107,2025-11-18,2025,November,Warehouse,Packaging and loading,6099.91,Paid,VCH-00107
+EXP0108,2025-06-15,2025,June,Field Operations,Supplier payment,17091.37,Pending,VCH-00108
+EXP0109,2025-08-27,2025,August,Field Operations,Field travel,12904.33,Paid,VCH-00109
+EXP0110,2025-03-03,2025,March,Administration,Repairs and maintenance,28865.0,Approved,VCH-00110
+EXP0111,2025-10-27,2025,October,Transport,Packaging and loading,24367.28,Approved,VCH-00111
+EXP0112,2025-09-16,2025,September,Administration,Stock handling,36742.31,Approved,VCH-00112
+EXP0113,2025-05-28,2025,May,Procurement,Supplier payment,18094.77,Paid,VCH-00113
+EXP0114,2025-02-06,2025,February,Field Operations,Stock handling,9328.72,Paid,VCH-00114
+EXP0115,2025-03-22,2025,March,Procurement,Packaging and loading,19223.31,Paid,VCH-00115
+EXP0116,2025-11-09,2025,November,Transport,Repairs and maintenance,35447.27,Paid,VCH-00116
+EXP0117,2025-02-18,2025,February,Field Operations,Repairs and maintenance,24476.39,Pending,VCH-00117
+EXP0118,2025-09-01,2025,September,Field Operations,Packaging and loading,38727.9,Paid,VCH-00118
+EXP0119,2025-07-19,2025,July,Transport,Fuel and vehicle costs,8353.89,Paid,VCH-00119
+EXP0120,2025-10-28,2025,October,Procurement,Repairs and maintenance,33536.95,Approved,VCH-00120
+EXP0121,2025-05-19,2025,May,Field Operations,Office operations,28364.11,Paid,VCH-00121
+EXP0122,2025-03-20,2025,March,Warehouse,Packaging and loading,18417.47,Paid,VCH-00122
+EXP0123,2025-07-02,2025,July,Warehouse,Office operations,29775.29,Pending,VCH-00123
+EXP0124,2025-06-26,2025,June,Procurement,Field travel,15845.71,Pending,VCH-00124
+EXP0125,2025-05-22,2025,May,Field Operations,Fuel and vehicle costs,36400.27,Paid,VCH-00125
+EXP0126,2025-03-15,2025,March,Warehouse,Repairs and maintenance,40981.67,Pending,VCH-00126
+EXP0127,2025-12-03,2025,December,Field Operations,Stock handling,26396.68,Approved,VCH-00127
+EXP0128,2025-04-25,2025,April,Field Operations,Repairs and maintenance,31767.32,Paid,VCH-00128
+EXP0129,2025-09-23,2025,September,Transport,Packaging and loading,5091.87,Paid,VCH-00129
+EXP0130,2025-09-07,2025,September,Inventory Control,Stock handling,3643.45,Paid,VCH-00130
+EXP0131,2025-04-12,2025,April,Procurement,Stock handling,20529.72,Pending,VCH-00131
+EXP0132,2025-06-21,2025,June,Field Operations,Fuel and vehicle costs,22452.49,Paid,VCH-00132
+EXP0133,2025-04-15,2025,April,Warehouse,Warehouse rent and utilities,21807.08,Approved,VCH-00133
+EXP0134,2025-10-06,2025,October,Inventory Control,Field travel,16315.52,Paid,VCH-00134
+EXP0135,2025-05-06,2025,May,Procurement,Stock handling,17769.34,Paid,VCH-00135
+EXP0136,2025-11-09,2025,November,Transport,Packaging and loading,29268.96,Paid,VCH-00136
+EXP0137,2025-11-05,2025,November,Procurement,Warehouse rent and utilities,21226.84,Paid,VCH-00137
+EXP0138,2025-04-10,2025,April,Warehouse,Field travel,26529.58,Approved,VCH-00138
+EXP0139,2025-07-07,2025,July,Warehouse,Office operations,20630.42,Pending,VCH-00139
+EXP0140,2025-11-13,2025,November,Inventory Control,Fuel and vehicle costs,35060.28,Paid,VCH-00140
+EXP0141,2025-09-27,2025,September,Administration,Repairs and maintenance,40676.18,Pending,VCH-00141
+EXP0142,2025-05-03,2025,May,Administration,Repairs and maintenance,6770.13,Pending,VCH-00142
+EXP0143,2025-11-09,2025,November,Warehouse,Field travel,36528.92,Paid,VCH-00143
+EXP0144,2025-03-02,2025,March,Inventory Control,Packaging and loading,32736.24,Pending,VCH-00144
+EXP0145,2025-11-21,2025,November,Transport,Office operations,30990.69,Pending,VCH-00145
+EXP0146,2025-05-24,2025,May,Field Operations,Supplier payment,18481.66,Paid,VCH-00146
+EXP0147,2025-06-22,2025,June,Administration,Office operations,30678.09,Pending,VCH-00147
+EXP0148,2025-09-27,2025,September,Warehouse,Warehouse rent and utilities,35894.06,Pending,VCH-00148
+EXP0149,2025-02-09,2025,February,Field Operations,Warehouse rent and utilities,7553.79,Pending,VCH-00149
+EXP0150,2025-11-08,2025,November,Procurement,Field travel,11279.01,Approved,VCH-00150
+EXP0151,2025-06-10,2025,June,Warehouse,Office operations,12792.09,Paid,VCH-00151
+EXP0152,2025-08-19,2025,August,Procurement,Fuel and vehicle costs,36722.54,Approved,VCH-00152
+EXP0153,2025-04-22,2025,April,Inventory Control,Packaging and loading,7232.73,Pending,VCH-00153
+EXP0154,2025-07-05,2025,July,Procurement,Warehouse rent and utilities,36898.54,Paid,VCH-00154
+EXP0155,2025-06-15,2025,June,Field Operations,Warehouse rent and utilities,41494.07,Pending,VCH-00155
+EXP0156,2025-12-16,2025,December,Transport,Repairs and maintenance,33268.18,Paid,VCH-00156
+EXP0157,2025-06-15,2025,June,Administration,Field travel,4791.54,Paid,VCH-00157
+EXP0158,2025-03-16,2025,March,Inventory Control,Fuel and vehicle costs,32697.11,Paid,VCH-00158
+EXP0159,2025-10-13,2025,October,Field Operations,Packaging and loading,27522.76,Approved,VCH-00159
+EXP0160,2025-07-07,2025,July,Procurement,Repairs and maintenance,3990.15,Paid,VCH-00160
+EXP0161,2025-06-22,2025,June,Inventory Control,Supplier payment,10027.78,Paid,VCH-00161
+EXP0162,2025-04-10,2025,April,Administration,Warehouse rent and utilities,37140.91,Paid,VCH-00162
+EXP0163,2025-07-06,2025,July,Inventory Control,Fuel and vehicle costs,25752.49,Paid,VCH-00163
+EXP0164,2025-05-17,2025,May,Warehouse,Repairs and maintenance,20509.09,Approved,VCH-00164
+EXP0165,2025-11-16,2025,November,Transport,Repairs and maintenance,16037.95,Paid,VCH-00165
+EXP0166,2025-03-08,2025,March,Field Operations,Warehouse rent and utilities,3255.43,Paid,VCH-00166
+EXP0167,2025-12-06,2025,December,Procurement,Fuel and vehicle costs,25792.87,Pending,VCH-00167
+EXP0168,2025-12-13,2025,December,Administration,Field travel,33789.02,Paid,VCH-00168
+EXP0169,2025-10-21,2025,October,Procurement,Supplier payment,28647.81,Paid,VCH-00169
+EXP0170,2025-12-13,2025,December,Procurement,Fuel and vehicle costs,18962.63,Pending,VCH-00170
+EXP0171,2025-08-23,2025,August,Administration,Supplier payment,8548.52,Pending,VCH-00171
+EXP0172,2025-07-17,2025,July,Administration,Field travel,6488.7,Paid,VCH-00172
+EXP0173,2025-07-20,2025,July,Procurement,Fuel and vehicle costs,22707.6,Pending,VCH-00173
+EXP0174,2025-02-20,2025,February,Procurement,Stock handling,22160.69,Pending,VCH-00174
+EXP0175,2025-09-14,2025,September,Transport,Field travel,16637.91,Paid,VCH-00175
+EXP0176,2025-01-07,2025,January,Inventory Control,Office operations,22106.01,Pending,VCH-00176
+EXP0177,2025-04-03,2025,April,Procurement,Fuel and vehicle costs,3003.6,Approved,VCH-00177
+EXP0178,2025-03-03,2025,March,Procurement,Fuel and vehicle costs,33291.29,Pending,VCH-00178
+EXP0179,2025-11-10,2025,November,Transport,Field travel,20541.67,Approved,VCH-00179
+EXP0180,2025-01-28,2025,January,Procurement,Supplier payment,34620.55,Pending,VCH-00180
