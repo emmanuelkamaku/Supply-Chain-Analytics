@@ -1,0 +1,73 @@
+Budget ID,Financial Year,Month,Cost Category,Budget Amount (KES)
+BDG001,2025,January,Procurement,238123.11
+BDG002,2025,January,Transport,86577.81
+BDG003,2025,January,Warehouse,69388.97
+BDG004,2025,January,Field Operations,79337.0
+BDG005,2025,January,Inventory Control,38227.34
+BDG006,2025,January,Administration,46892.36
+BDG007,2025,February,Procurement,221239.35
+BDG008,2025,February,Transport,93890.72
+BDG009,2025,February,Warehouse,70003.04
+BDG010,2025,February,Field Operations,81202.95
+BDG011,2025,February,Inventory Control,37838.08
+BDG012,2025,February,Administration,46530.67
+BDG013,2025,March,Procurement,225820.36
+BDG014,2025,March,Transport,93543.44
+BDG015,2025,March,Warehouse,61988.91
+BDG016,2025,March,Field Operations,83685.0
+BDG017,2025,March,Inventory Control,34248.44
+BDG018,2025,March,Administration,46554.62
+BDG019,2025,April,Procurement,244305.48
+BDG020,2025,April,Transport,92059.47
+BDG021,2025,April,Warehouse,71502.02
+BDG022,2025,April,Field Operations,81227.71
+BDG023,2025,April,Inventory Control,33149.12
+BDG024,2025,April,Administration,48150.85
+BDG025,2025,May,Procurement,220510.23
+BDG026,2025,May,Transport,83867.15
+BDG027,2025,May,Warehouse,63405.21
+BDG028,2025,May,Field Operations,78838.44
+BDG029,2025,May,Inventory Control,37109.99
+BDG030,2025,May,Administration,42594.22
+BDG031,2025,June,Procurement,208834.71
+BDG032,2025,June,Transport,88597.74
+BDG033,2025,June,Warehouse,63018.21
+BDG034,2025,June,Field Operations,81653.33
+BDG035,2025,June,Inventory Control,34948.91
+BDG036,2025,June,Administration,42679.54
+BDG037,2025,July,Procurement,230225.69
+BDG038,2025,July,Transport,94100.63
+BDG039,2025,July,Warehouse,64677.24
+BDG040,2025,July,Field Operations,70132.74
+BDG041,2025,July,Inventory Control,37762.19
+BDG042,2025,July,Administration,48319.96
+BDG043,2025,August,Procurement,220125.43
+BDG044,2025,August,Transport,96296.44
+BDG045,2025,August,Warehouse,68831.15
+BDG046,2025,August,Field Operations,82159.76
+BDG047,2025,August,Inventory Control,35382.87
+BDG048,2025,August,Administration,45792.4
+BDG049,2025,September,Procurement,228006.04
+BDG050,2025,September,Transport,98440.34
+BDG051,2025,September,Warehouse,70813.18
+BDG052,2025,September,Field Operations,70397.12
+BDG053,2025,September,Inventory Control,39005.05
+BDG054,2025,September,Administration,47113.56
+BDG055,2025,October,Procurement,233080.72
+BDG056,2025,October,Transport,98101.91
+BDG057,2025,October,Warehouse,70143.81
+BDG058,2025,October,Field Operations,74965.74
+BDG059,2025,October,Inventory Control,38976.9
+BDG060,2025,October,Administration,48823.63
+BDG061,2025,November,Procurement,224167.46
+BDG062,2025,November,Transport,88611.57
+BDG063,2025,November,Warehouse,63486.71
+BDG064,2025,November,Field Operations,77209.66
+BDG065,2025,November,Inventory Control,33114.16
+BDG066,2025,November,Administration,49071.8
+BDG067,2025,December,Procurement,237085.36
+BDG068,2025,December,Transport,98894.78
+BDG069,2025,December,Warehouse,69709.3
+BDG070,2025,December,Field Operations,69689.14
+BDG071,2025,December,Inventory Control,36583.26
+BDG072,2025,December,Administration,48930.32

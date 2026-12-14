@@ -1,0 +1,141 @@
+Order ID,Customer,Region,District,Product ID,Product Name,Quantity Ordered,Order Date,Required Delivery Date,Order Status,Order Value (KES)
+SO0001,Mwangaza Retailers,Coast,Mombasa,PR012,LPG Hose & Regulator Set,14,2025-05-26,2025-06-02,Cancelled,24523.66
+SO0002,Coast Community Shop,Coast,Kilifi,PR003,Solar Lantern,21,2025-03-18,2025-03-26,Completed,47236.14
+SO0003,Nakuru Solar Centre,Nairobi,Nairobi,PR014,Charge Controller 10A,6,2025-06-29,2025-07-06,Cancelled,10878.18
+SO0004,Lakeview Energy Store,Rift Valley,Nakuru,PR005,Solar Panel 100W,14,2025-03-08,2025-03-20,Cancelled,158389.28
+SO0005,Eastern Green Mart,Rift Valley,Eldoret,PR016,Solar Mounting Kit,11,2025-10-14,2025-10-23,Cancelled,32166.97
+SO0006,Urban Home Supplies,Western,Kisumu,PR007,LED Bulb 5W,6,2025-12-10,2025-12-21,Completed,2121.06
+SO0007,Kisumu Clean Energy,Central,Thika,PR018,Solar Lantern Battery,15,2025-09-18,2025-09-26,Completed,13242.45
+SO0008,Rift Valley Traders,Eastern,Meru,PR009,Improved Cookstove,7,2025-04-20,2025-04-28,Partially Fulfilled,24582.32
+SO0009,Central Hardware Hub,Coast,Mombasa,PR020,LED Tube Light 18W,4,2025-06-01,2025-06-05,Open,4551.6
+SO0010,Bright Homes Cooperative,Coast,Kilifi,PR011,LPG Stove Single Burner,18,2025-01-20,2025-01-28,Open,91472.76
+SO0011,Mwangaza Retailers,Nairobi,Nairobi,PR002,Solar Home System 40W,24,2025-11-16,2025-11-21,Cancelled,369502.56
+SO0012,Coast Community Shop,Rift Valley,Nakuru,PR013,USB Charging Cable,9,2025-08-16,2025-08-28,Completed,1726.47
+SO0013,Nakuru Solar Centre,Rift Valley,Eldoret,PR004,Solar Panel 50W,16,2025-04-30,2025-05-11,Completed,100216.96
+SO0014,Lakeview Energy Store,Western,Kisumu,PR015,Inverter 500W,8,2025-07-08,2025-07-20,Partially Fulfilled,104340.48
+SO0015,Eastern Green Mart,Central,Thika,PR006,Rechargeable Battery 12V,14,2025-09-15,2025-09-26,Partially Fulfilled,60269.02
+SO0016,Urban Home Supplies,Eastern,Meru,PR017,Cookstove Spare Parts Kit,21,2025-03-12,2025-03-19,Completed,17291.82
+SO0017,Kisumu Clean Energy,Coast,Mombasa,PR008,LED Bulb 9W,13,2025-10-11,2025-10-15,Cancelled,6304.48
+SO0018,Rift Valley Traders,Coast,Kilifi,PR019,Solar Home System 60W,5,2025-05-26,2025-05-30,Completed,100522.25
+SO0019,Central Hardware Hub,Nairobi,Nairobi,PR010,Institutional Cookstove,18,2025-03-17,2025-03-26,Completed,429657.3
+SO0020,Bright Homes Cooperative,Rift Valley,Nakuru,PR001,Solar Home System 20W,13,2025-01-14,2025-01-23,Completed,126414.34
+SO0021,Mwangaza Retailers,Rift Valley,Eldoret,PR012,LPG Hose & Regulator Set,13,2025-05-01,2025-05-10,Completed,22771.97
+SO0022,Coast Community Shop,Western,Kisumu,PR003,Solar Lantern,2,2025-06-13,2025-06-17,Cancelled,4498.68
+SO0023,Nakuru Solar Centre,Central,Thika,PR014,Charge Controller 10A,6,2025-03-12,2025-03-15,Completed,10878.18
+SO0024,Lakeview Energy Store,Eastern,Meru,PR005,Solar Panel 100W,24,2025-03-13,2025-03-23,Partially Fulfilled,271524.48
+SO0025,Eastern Green Mart,Coast,Mombasa,PR016,Solar Mounting Kit,10,2025-04-21,2025-04-26,Open,29242.7
+SO0026,Urban Home Supplies,Coast,Kilifi,PR007,LED Bulb 5W,21,2025-09-28,2025-10-07,Completed,7423.71
+SO0027,Kisumu Clean Energy,Nairobi,Nairobi,PR018,Solar Lantern Battery,9,2025-06-04,2025-06-08,Completed,7945.47
+SO0028,Rift Valley Traders,Rift Valley,Nakuru,PR009,Improved Cookstove,22,2025-11-15,2025-11-25,Completed,77258.72
+SO0029,Central Hardware Hub,Rift Valley,Eldoret,PR020,LED Tube Light 18W,21,2025-10-02,2025-10-05,Cancelled,23895.9
+SO0030,Bright Homes Cooperative,Western,Kisumu,PR011,LPG Stove Single Burner,9,2025-03-15,2025-03-22,Partially Fulfilled,45736.38
+SO0031,Mwangaza Retailers,Central,Thika,PR002,Solar Home System 40W,20,2025-08-02,2025-08-07,Cancelled,307918.8
+SO0032,Coast Community Shop,Eastern,Meru,PR013,USB Charging Cable,18,2025-07-04,2025-07-08,Open,3452.94
+SO0033,Nakuru Solar Centre,Coast,Mombasa,PR004,Solar Panel 50W,18,2025-10-11,2025-10-14,Partially Fulfilled,112744.08
+SO0034,Lakeview Energy Store,Coast,Kilifi,PR015,Inverter 500W,14,2025-07-11,2025-07-18,Cancelled,182595.84
+SO0035,Eastern Green Mart,Nairobi,Nairobi,PR006,Rechargeable Battery 12V,23,2025-11-18,2025-11-22,Open,99013.39
+SO0036,Urban Home Supplies,Rift Valley,Nakuru,PR017,Cookstove Spare Parts Kit,12,2025-03-10,2025-03-13,Completed,9881.04
+SO0037,Kisumu Clean Energy,Rift Valley,Eldoret,PR008,LED Bulb 9W,22,2025-03-31,2025-04-10,Cancelled,10669.12
+SO0038,Rift Valley Traders,Western,Kisumu,PR019,Solar Home System 60W,7,2025-03-11,2025-03-15,Cancelled,140731.15
+SO0039,Central Hardware Hub,Central,Thika,PR010,Institutional Cookstove,16,2025-01-19,2025-01-26,Completed,381917.6
+SO0040,Bright Homes Cooperative,Eastern,Meru,PR001,Solar Home System 20W,3,2025-06-11,2025-06-18,Open,29172.54
+SO0041,Mwangaza Retailers,Coast,Mombasa,PR012,LPG Hose & Regulator Set,3,2025-11-28,2025-12-04,Completed,5255.07
+SO0042,Coast Community Shop,Coast,Kilifi,PR003,Solar Lantern,3,2025-12-02,2025-12-10,Completed,6748.02
+SO0043,Nakuru Solar Centre,Nairobi,Nairobi,PR014,Charge Controller 10A,15,2025-07-24,2025-08-03,Partially Fulfilled,27195.45
+SO0044,Lakeview Energy Store,Rift Valley,Nakuru,PR005,Solar Panel 100W,24,2025-09-12,2025-09-20,Open,271524.48
+SO0045,Eastern Green Mart,Rift Valley,Eldoret,PR016,Solar Mounting Kit,15,2025-11-05,2025-11-10,Open,43864.05
+SO0046,Urban Home Supplies,Western,Kisumu,PR007,LED Bulb 5W,11,2025-06-06,2025-06-16,Open,3888.61
+SO0047,Kisumu Clean Energy,Central,Thika,PR018,Solar Lantern Battery,7,2025-08-16,2025-08-24,Partially Fulfilled,6179.81
+SO0048,Rift Valley Traders,Eastern,Meru,PR009,Improved Cookstove,21,2025-08-11,2025-08-18,Cancelled,73746.96
+SO0049,Central Hardware Hub,Coast,Mombasa,PR020,LED Tube Light 18W,3,2025-02-08,2025-02-17,Completed,3413.7
+SO0050,Bright Homes Cooperative,Coast,Kilifi,PR011,LPG Stove Single Burner,23,2025-03-23,2025-03-26,Completed,116881.86
+SO0051,Mwangaza Retailers,Nairobi,Nairobi,PR002,Solar Home System 40W,23,2025-08-13,2025-08-16,Completed,354106.62
+SO0052,Coast Community Shop,Rift Valley,Nakuru,PR013,USB Charging Cable,22,2025-07-07,2025-07-15,Partially Fulfilled,4220.26
+SO0053,Nakuru Solar Centre,Rift Valley,Eldoret,PR004,Solar Panel 50W,6,2025-12-14,2025-12-24,Completed,37581.36
+SO0054,Lakeview Energy Store,Western,Kisumu,PR015,Inverter 500W,4,2025-10-21,2025-10-26,Open,52170.24
+SO0055,Eastern Green Mart,Central,Thika,PR006,Rechargeable Battery 12V,5,2025-01-14,2025-01-19,Partially Fulfilled,21524.65
+SO0056,Urban Home Supplies,Eastern,Meru,PR017,Cookstove Spare Parts Kit,10,2025-05-14,2025-05-24,Completed,8234.2
+SO0057,Kisumu Clean Energy,Coast,Mombasa,PR008,LED Bulb 9W,24,2025-09-09,2025-09-15,Completed,11639.04
+SO0058,Rift Valley Traders,Coast,Kilifi,PR019,Solar Home System 60W,16,2025-03-30,2025-04-09,Completed,321671.2
+SO0059,Central Hardware Hub,Nairobi,Nairobi,PR010,Institutional Cookstove,12,2025-12-08,2025-12-16,Cancelled,286438.2
+SO0060,Bright Homes Cooperative,Rift Valley,Nakuru,PR001,Solar Home System 20W,24,2025-11-23,2025-11-28,Completed,233380.32
+SO0061,Mwangaza Retailers,Rift Valley,Eldoret,PR012,LPG Hose & Regulator Set,5,2025-04-13,2025-04-18,Completed,8758.45
+SO0062,Coast Community Shop,Western,Kisumu,PR003,Solar Lantern,2,2025-07-04,2025-07-15,Open,4498.68
+SO0063,Nakuru Solar Centre,Central,Thika,PR014,Charge Controller 10A,21,2025-02-14,2025-02-18,Completed,38073.63
+SO0064,Lakeview Energy Store,Eastern,Meru,PR005,Solar Panel 100W,17,2025-09-27,2025-10-06,Partially Fulfilled,192329.84
+SO0065,Eastern Green Mart,Coast,Mombasa,PR016,Solar Mounting Kit,12,2025-11-25,2025-11-29,Partially Fulfilled,35091.24
+SO0066,Urban Home Supplies,Coast,Kilifi,PR007,LED Bulb 5W,6,2025-10-10,2025-10-22,Completed,2121.06
+SO0067,Kisumu Clean Energy,Nairobi,Nairobi,PR018,Solar Lantern Battery,15,2025-09-15,2025-09-18,Completed,13242.45
+SO0068,Rift Valley Traders,Rift Valley,Nakuru,PR009,Improved Cookstove,11,2025-03-26,2025-03-31,Completed,38629.36
+SO0069,Central Hardware Hub,Rift Valley,Eldoret,PR020,LED Tube Light 18W,13,2025-09-23,2025-09-30,Completed,14792.7
+SO0070,Bright Homes Cooperative,Western,Kisumu,PR011,LPG Stove Single Burner,22,2025-10-10,2025-10-17,Completed,111800.04
+SO0071,Mwangaza Retailers,Central,Thika,PR002,Solar Home System 40W,21,2025-10-01,2025-10-05,Open,323314.74
+SO0072,Coast Community Shop,Eastern,Meru,PR013,USB Charging Cable,20,2025-10-25,2025-10-30,Completed,3836.6
+SO0073,Nakuru Solar Centre,Coast,Mombasa,PR004,Solar Panel 50W,21,2025-06-22,2025-07-04,Completed,131534.76
+SO0074,Lakeview Energy Store,Coast,Kilifi,PR015,Inverter 500W,4,2025-01-24,2025-02-05,Completed,52170.24
+SO0075,Eastern Green Mart,Nairobi,Nairobi,PR006,Rechargeable Battery 12V,20,2025-08-02,2025-08-14,Cancelled,86098.6
+SO0076,Urban Home Supplies,Rift Valley,Nakuru,PR017,Cookstove Spare Parts Kit,22,2025-06-04,2025-06-14,Completed,18115.24
+SO0077,Kisumu Clean Energy,Rift Valley,Eldoret,PR008,LED Bulb 9W,14,2025-06-02,2025-06-12,Completed,6789.44
+SO0078,Rift Valley Traders,Western,Kisumu,PR019,Solar Home System 60W,7,2025-08-14,2025-08-23,Partially Fulfilled,140731.15
+SO0079,Central Hardware Hub,Central,Thika,PR010,Institutional Cookstove,6,2025-06-10,2025-06-18,Cancelled,143219.1
+SO0080,Bright Homes Cooperative,Eastern,Meru,PR001,Solar Home System 20W,13,2025-07-24,2025-07-29,Completed,126414.34
+SO0081,Mwangaza Retailers,Coast,Mombasa,PR012,LPG Hose & Regulator Set,5,2025-06-13,2025-06-19,Partially Fulfilled,8758.45
+SO0082,Coast Community Shop,Coast,Kilifi,PR003,Solar Lantern,6,2025-02-19,2025-02-22,Completed,13496.04
+SO0083,Nakuru Solar Centre,Nairobi,Nairobi,PR014,Charge Controller 10A,15,2025-05-08,2025-05-13,Completed,27195.45
+SO0084,Lakeview Energy Store,Rift Valley,Nakuru,PR005,Solar Panel 100W,12,2025-04-08,2025-04-13,Partially Fulfilled,135762.24
+SO0085,Eastern Green Mart,Rift Valley,Eldoret,PR016,Solar Mounting Kit,11,2025-09-12,2025-09-15,Completed,32166.97
+SO0086,Urban Home Supplies,Western,Kisumu,PR007,LED Bulb 5W,16,2025-05-04,2025-05-10,Open,5656.16
+SO0087,Kisumu Clean Energy,Central,Thika,PR018,Solar Lantern Battery,22,2025-12-11,2025-12-21,Completed,19422.26
+SO0088,Rift Valley Traders,Eastern,Meru,PR009,Improved Cookstove,5,2025-08-09,2025-08-14,Completed,17558.8
+SO0089,Central Hardware Hub,Coast,Mombasa,PR020,LED Tube Light 18W,14,2025-07-07,2025-07-10,Partially Fulfilled,15930.6
+SO0090,Bright Homes Cooperative,Coast,Kilifi,PR011,LPG Stove Single Burner,13,2025-10-11,2025-10-18,Completed,66063.66
+SO0091,Mwangaza Retailers,Nairobi,Nairobi,PR002,Solar Home System 40W,16,2025-10-09,2025-10-16,Open,246335.04
+SO0092,Coast Community Shop,Rift Valley,Nakuru,PR013,USB Charging Cable,5,2025-03-07,2025-03-11,Partially Fulfilled,959.15
+SO0093,Nakuru Solar Centre,Rift Valley,Eldoret,PR004,Solar Panel 50W,13,2025-03-15,2025-03-21,Open,81426.28
+SO0094,Lakeview Energy Store,Western,Kisumu,PR015,Inverter 500W,18,2025-01-21,2025-01-24,Completed,234766.08
+SO0095,Eastern Green Mart,Central,Thika,PR006,Rechargeable Battery 12V,12,2025-08-31,2025-09-11,Partially Fulfilled,51659.16
+SO0096,Urban Home Supplies,Eastern,Meru,PR017,Cookstove Spare Parts Kit,12,2025-11-10,2025-11-18,Completed,9881.04
+SO0097,Kisumu Clean Energy,Coast,Mombasa,PR008,LED Bulb 9W,11,2025-10-31,2025-11-08,Open,5334.56
+SO0098,Rift Valley Traders,Coast,Kilifi,PR019,Solar Home System 60W,19,2025-09-08,2025-09-20,Completed,381984.55
+SO0099,Central Hardware Hub,Nairobi,Nairobi,PR010,Institutional Cookstove,13,2025-06-19,2025-06-23,Partially Fulfilled,310308.05
+SO0100,Bright Homes Cooperative,Rift Valley,Nakuru,PR001,Solar Home System 20W,24,2025-11-19,2025-11-22,Open,233380.32
+SO0101,Mwangaza Retailers,Rift Valley,Eldoret,PR012,LPG Hose & Regulator Set,22,2025-10-24,2025-11-05,Completed,38537.18
+SO0102,Coast Community Shop,Western,Kisumu,PR003,Solar Lantern,20,2025-09-03,2025-09-08,Open,44986.8
+SO0103,Nakuru Solar Centre,Central,Thika,PR014,Charge Controller 10A,21,2025-07-14,2025-07-19,Cancelled,38073.63
+SO0104,Lakeview Energy Store,Eastern,Meru,PR005,Solar Panel 100W,8,2025-01-10,2025-01-20,Completed,90508.16
+SO0105,Eastern Green Mart,Coast,Mombasa,PR016,Solar Mounting Kit,15,2025-04-15,2025-04-24,Open,43864.05
+SO0106,Urban Home Supplies,Coast,Kilifi,PR007,LED Bulb 5W,17,2025-02-01,2025-02-06,Open,6009.67
+SO0107,Kisumu Clean Energy,Nairobi,Nairobi,PR018,Solar Lantern Battery,18,2025-07-12,2025-07-20,Completed,15890.94
+SO0108,Rift Valley Traders,Rift Valley,Nakuru,PR009,Improved Cookstove,12,2025-10-07,2025-10-15,Cancelled,42141.12
+SO0109,Central Hardware Hub,Rift Valley,Eldoret,PR020,LED Tube Light 18W,23,2025-11-26,2025-12-03,Open,26171.7
+SO0110,Bright Homes Cooperative,Western,Kisumu,PR011,LPG Stove Single Burner,9,2025-05-23,2025-06-03,Completed,45736.38
+SO0111,Mwangaza Retailers,Central,Thika,PR002,Solar Home System 40W,11,2025-04-17,2025-04-27,Completed,169355.34
+SO0112,Coast Community Shop,Eastern,Meru,PR013,USB Charging Cable,19,2025-05-21,2025-05-28,Completed,3644.77
+SO0113,Nakuru Solar Centre,Coast,Mombasa,PR004,Solar Panel 50W,19,2025-07-14,2025-07-23,Completed,119007.64
+SO0114,Lakeview Energy Store,Coast,Kilifi,PR015,Inverter 500W,11,2025-01-22,2025-01-29,Cancelled,143468.16
+SO0115,Eastern Green Mart,Nairobi,Nairobi,PR006,Rechargeable Battery 12V,17,2025-04-20,2025-04-26,Open,73183.81
+SO0116,Urban Home Supplies,Rift Valley,Nakuru,PR017,Cookstove Spare Parts Kit,5,2025-11-12,2025-11-24,Completed,4117.1
+SO0117,Kisumu Clean Energy,Rift Valley,Eldoret,PR008,LED Bulb 9W,23,2025-09-29,2025-10-05,Cancelled,11154.08
+SO0118,Rift Valley Traders,Western,Kisumu,PR019,Solar Home System 60W,17,2025-02-21,2025-02-26,Completed,341775.65
+SO0119,Central Hardware Hub,Central,Thika,PR010,Institutional Cookstove,15,2025-12-01,2025-12-11,Partially Fulfilled,358047.75
+SO0120,Bright Homes Cooperative,Eastern,Meru,PR001,Solar Home System 20W,12,2025-05-27,2025-05-30,Completed,116690.16
+SO0121,Mwangaza Retailers,Coast,Mombasa,PR012,LPG Hose & Regulator Set,9,2025-10-01,2025-10-04,Completed,15765.21
+SO0122,Coast Community Shop,Coast,Kilifi,PR003,Solar Lantern,3,2025-07-23,2025-08-02,Completed,6748.02
+SO0123,Nakuru Solar Centre,Nairobi,Nairobi,PR014,Charge Controller 10A,3,2025-01-05,2025-01-12,Open,5439.09
+SO0124,Lakeview Energy Store,Rift Valley,Nakuru,PR005,Solar Panel 100W,12,2025-05-26,2025-06-05,Cancelled,135762.24
+SO0125,Eastern Green Mart,Rift Valley,Eldoret,PR016,Solar Mounting Kit,17,2025-03-10,2025-03-21,Partially Fulfilled,49712.59
+SO0126,Urban Home Supplies,Western,Kisumu,PR007,LED Bulb 5W,12,2025-03-25,2025-04-04,Cancelled,4242.12
+SO0127,Kisumu Clean Energy,Central,Thika,PR018,Solar Lantern Battery,11,2025-10-18,2025-10-24,Completed,9711.13
+SO0128,Rift Valley Traders,Eastern,Meru,PR009,Improved Cookstove,14,2025-08-07,2025-08-18,Completed,49164.64
+SO0129,Central Hardware Hub,Coast,Mombasa,PR020,LED Tube Light 18W,23,2025-02-18,2025-02-23,Completed,26171.7
+SO0130,Bright Homes Cooperative,Coast,Kilifi,PR011,LPG Stove Single Burner,9,2025-01-04,2025-01-11,Partially Fulfilled,45736.38
+SO0131,Mwangaza Retailers,Nairobi,Nairobi,PR002,Solar Home System 40W,12,2025-06-04,2025-06-16,Cancelled,184751.28
+SO0132,Coast Community Shop,Rift Valley,Nakuru,PR013,USB Charging Cable,10,2025-12-01,2025-12-09,Cancelled,1918.3
+SO0133,Nakuru Solar Centre,Rift Valley,Eldoret,PR004,Solar Panel 50W,7,2025-07-27,2025-08-07,Cancelled,43844.92
+SO0134,Lakeview Energy Store,Western,Kisumu,PR015,Inverter 500W,24,2025-03-02,2025-03-09,Completed,313021.44
+SO0135,Eastern Green Mart,Central,Thika,PR006,Rechargeable Battery 12V,9,2025-03-10,2025-03-20,Completed,38744.37
+SO0136,Urban Home Supplies,Eastern,Meru,PR017,Cookstove Spare Parts Kit,21,2025-07-11,2025-07-20,Cancelled,17291.82
+SO0137,Kisumu Clean Energy,Coast,Mombasa,PR008,LED Bulb 9W,17,2025-10-03,2025-10-09,Completed,8244.32
+SO0138,Rift Valley Traders,Coast,Kilifi,PR019,Solar Home System 60W,21,2025-02-11,2025-02-22,Partially Fulfilled,422193.45
+SO0139,Central Hardware Hub,Nairobi,Nairobi,PR010,Institutional Cookstove,20,2025-02-27,2025-03-02,Open,477397.0
+SO0140,Bright Homes Cooperative,Rift Valley,Nakuru,PR001,Solar Home System 20W,8,2025-10-21,2025-11-01,Completed,77793.44

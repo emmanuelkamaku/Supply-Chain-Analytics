@@ -1,0 +1,13 @@
+Supplier ID,Supplier Name,Town,Region,Email (fictional),Supplier Rating,Standard Lead Time (Days),Status
+SUP001,Coastline Energy Traders,Mombasa,Coast,coastline@example.test,A,18,Active
+SUP002,SolarPro Distributors,Nairobi,Nairobi,solarpro@example.test,B,12,Active
+SUP003,East Africa Components,Thika,Central,east@example.test,B,15,Active
+SUP004,Green Flame Supplies,Nakuru,Rift Valley,green@example.test,A,21,Active
+SUP005,BrightHome Technologies,Kisumu,Western,brighthome@example.test,C,14,Active
+SUP006,Mwangaza Wholesale,Nairobi,Nairobi,mwangaza@example.test,A,10,Active
+SUP007,Reliable Hardware & Energy,Mombasa,Coast,reliable@example.test,B,24,Active
+SUP008,EcoPower Solutions,Eldoret,Rift Valley,ecopower@example.test,A,16,Active
+SUP009,Sunrise Appliance Suppliers,Meru,Eastern,sunrise@example.test,C,19,Active
+SUP010,Clean Cooking Products Ltd,Nairobi,Nairobi,clean@example.test,C,13,Active
+SUP011,Lake Region Industrial Supply,Kisumu,Western,lake@example.test,A,22,Active
+SUP012,Jua Kali Solar Components,Thika,Central,jua@example.test,C,17,Active

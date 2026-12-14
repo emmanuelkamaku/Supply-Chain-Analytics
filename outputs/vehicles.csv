@@ -1,0 +1,16 @@
+Vehicle ID,Provider ID,Registration (fictional),Vehicle Type,Capacity (Tonnes),Status
+VH001,TP001,KD219Z,Van,5,Active
+VH002,TP002,KD928X,5-Tonne Truck,2,Maintenance
+VH003,TP003,KD567Z,Pickup,5,Maintenance
+VH004,TP004,KC840X,5-Tonne Truck,3,Active
+VH005,TP005,KB692X,Pickup,5,Active
+VH006,TP001,KA654X,Pickup,5,Active
+VH007,TP002,KC518X,Van,5,Active
+VH008,TP003,KD559Y,5-Tonne Truck,1,Maintenance
+VH009,TP004,KB769Y,Pickup,2,Maintenance
+VH010,TP005,KD641X,Van,1,Active
+VH011,TP001,KC574Z,5-Tonne Truck,5,Active
+VH012,TP002,KB571Y,Van,3,Active
+VH013,TP003,KA132Z,5-Tonne Truck,1,Active
+VH014,TP004,KB168X,Pickup,5,Maintenance
+VH015,TP005,KA350Z,Pickup,5,Active
