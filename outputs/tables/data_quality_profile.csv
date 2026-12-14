@@ -1,0 +1,19 @@
+table,rows,columns,duplicate_full_rows,missing_cells,missing_columns
+Suppliers,12,8,0,0,0
+Products,20,9,0,0,0
+Warehouses,4,5,0,0,0
+Purchase Orders,100,10,0,0,0
+PO Lines,300,7,0,0,0
+Inventory Movements,510,11,0,0,0
+Stock Summary,80,9,0,0,0
+Customer Orders,140,11,0,0,0
+Deliveries,108,11,0,0,0
+Transport Providers,5,4,0,0,0
+Vehicles,15,6,0,0,0
+Routes,8,5,0,0,0
+Transport Trips,100,13,0,0,0
+Monthly Budget,72,5,0,0,0
+Operating Expenses,180,9,0,0,0
+Demand Forecast,240,9,0,0,0
+Stock Counts,60,10,0,0,0
+Supplier Scorecard,12,6,0,0,0

@@ -1,0 +1,21 @@
+table,trimmed_text_cells,date_columns_standardised,rows_before,rows_after,rows_removed
+Read Me,0,,12,12,0
+Dashboard,19,,13,13,0
+Suppliers,0,,12,12,0
+Products,0,,20,20,0
+Warehouses,0,,4,4,0
+Purchase Orders,0,"Order Date, Expected Delivery, Actual Delivery",100,100,0
+PO Lines,0,,300,300,0
+Inventory Movements,0,Transaction Date,510,510,0
+Stock Summary,0,,80,80,0
+Customer Orders,0,"Order Date, Required Delivery Date",140,140,0
+Deliveries,0,Delivery Date,108,108,0
+Transport Providers,0,,5,5,0
+Vehicles,0,,15,15,0
+Routes,0,,8,8,0
+Transport Trips,0,Travel Date,100,100,0
+Monthly Budget,0,,72,72,0
+Operating Expenses,0,Expense Date,180,180,0
+Demand Forecast,0,,240,240,0
+Stock Counts,0,Count Date,60,60,0
+Supplier Scorecard,0,,12,12,0

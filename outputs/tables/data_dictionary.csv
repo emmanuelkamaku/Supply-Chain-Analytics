@@ -1,0 +1,149 @@
+table,field,data_type,missing_values,example_values
+Suppliers,Supplier ID,object,0,SUP001 | SUP002
+Suppliers,Supplier Name,object,0,Coastline Energy Traders | SolarPro Distributors
+Suppliers,Town,object,0,Mombasa | Nairobi
+Suppliers,Region,object,0,Coast | Nairobi
+Suppliers,Email (fictional),object,0,coastline@example.test | solarpro@example.test
+Suppliers,Supplier Rating,object,0,A | B
+Suppliers,Standard Lead Time (Days),int64,0,18 | 12
+Suppliers,Status,object,0,Active | Active
+Products,Product ID,object,0,PR001 | PR002
+Products,SKU,object,0,SKU-001 | SKU-002
+Products,Product Name,object,0,Solar Home System 20W | Solar Home System 40W
+Products,Category,object,0,Solar Kits | Solar Kits
+Products,Unit,object,0,Unit | Unit
+Products,Standard Unit Cost (KES),int64,0,7800 | 12500
+Products,Selling Price (KES),float64,0,9724.18 | 15395.94
+Products,Reorder Level,int64,0,18 | 12
+Products,Safety Stock,int64,0,12 | 8
+Warehouses,Warehouse ID,object,0,WH001 | WH002
+Warehouses,Warehouse Name,object,0,Mombasa Main Warehouse | Nairobi Distribution Centre
+Warehouses,Region,object,0,Coast | Nairobi
+Warehouses,District,object,0,Mombasa | Nairobi
+Warehouses,Capacity (Units),int64,0,1500 | 2200
+Purchase Orders,PO Number,object,0,PO0001 | PO0002
+Purchase Orders,Supplier ID,object,0,SUP001 | SUP002
+Purchase Orders,Supplier Name,object,0,Coastline Energy Traders | SolarPro Distributors
+Purchase Orders,Warehouse ID,object,0,WH001 | WH002
+Purchase Orders,Warehouse Name,object,0,Mombasa Main Warehouse | Nairobi Distribution Centre
+Purchase Orders,Order Date,datetime64[ns],0,2025-05-29 | 2025-03-25
+Purchase Orders,Expected Delivery,datetime64[ns],0,2025-06-16 | 2025-04-06
+Purchase Orders,Actual Delivery,datetime64[ns],0,2025-06-15 | 2025-04-08
+Purchase Orders,PO Status,object,0,Pending | Received
+Purchase Orders,PO Total (KES),float64,0,287374.56 | 74756.27
+PO Lines,PO Line ID,object,0,POL0001 | POL0002
+PO Lines,PO Number,object,0,PO0001 | PO0001
+PO Lines,Product ID,object,0,PR004 | PR009
+PO Lines,Product Name,object,0,Solar Panel 50W | Improved Cookstove
+PO Lines,Quantity Ordered,int64,0,22 | 32
+PO Lines,Unit Price (KES),float64,0,5518.8 | 2887.8
+PO Lines,Line Total (KES),float64,0,121413.6 | 92409.6
+Inventory Movements,Movement ID,object,0,IM00001 | IM00002
+Inventory Movements,Transaction Date,datetime64[ns],0,2025-04-08 | 2025-04-08
+Inventory Movements,Product ID,object,0,PR007 | PR012
+Inventory Movements,Product Name,object,0,LED Bulb 5W | LPG Hose & Regulator Set
+Inventory Movements,Warehouse ID,object,0,WH002 | WH002
+Inventory Movements,Warehouse Name,object,0,Nairobi Distribution Centre | Nairobi Distribution Centre
+Inventory Movements,Movement Type,object,0,Receipt | Receipt
+Inventory Movements,Quantity,int64,0,30 | 25
+Inventory Movements,Unit Cost (KES),float64,0,271.41 | 1297.82
+Inventory Movements,Movement Value (KES),float64,0,8142.3 | 32445.5
+Inventory Movements,Reference,object,0,PO0002 | PO0002
+Stock Summary,Product ID,object,0,PR001 | PR001
+Stock Summary,Product Name,object,0,Solar Home System 20W | Solar Home System 20W
+Stock Summary,Warehouse ID,object,0,WH001 | WH002
+Stock Summary,Warehouse Name,object,0,Mombasa Main Warehouse | Nairobi Distribution Centre
+Stock Summary,Calculated Stock Balance,int64,0,133 | 98
+Stock Summary,Reorder Level,int64,0,18 | 18
+Stock Summary,Safety Stock,int64,0,12 | 12
+Stock Summary,Stock Status,object,0,Sufficient | Sufficient
+Stock Summary,Estimated Stock Value (KES),int64,0,1037400 | 764400
+Customer Orders,Order ID,object,0,SO0001 | SO0002
+Customer Orders,Customer,object,0,Mwangaza Retailers | Coast Community Shop
+Customer Orders,Region,object,0,Coast | Coast
+Customer Orders,District,object,0,Mombasa | Kilifi
+Customer Orders,Product ID,object,0,PR012 | PR003
+Customer Orders,Product Name,object,0,LPG Hose & Regulator Set | Solar Lantern
+Customer Orders,Quantity Ordered,int64,0,14 | 21
+Customer Orders,Order Date,datetime64[ns],0,2025-05-26 | 2025-03-18
+Customer Orders,Required Delivery Date,datetime64[ns],0,2025-06-02 | 2025-03-26
+Customer Orders,Order Status,object,0,Cancelled | Completed
+Customer Orders,Order Value (KES),float64,0,24523.66 | 47236.14
+Deliveries,Delivery ID,object,0,DEL0001 | DEL0002
+Deliveries,Order ID,object,0,SO0002 | SO0006
+Deliveries,Product ID,object,0,PR003 | PR007
+Deliveries,Product Name,object,0,Solar Lantern | LED Bulb 5W
+Deliveries,Region,object,0,Coast | Western
+Deliveries,District,object,0,Kilifi | Kisumu
+Deliveries,Delivery Date,datetime64[ns],0,2025-03-28 | 2025-12-26
+Deliveries,Quantity Ordered,int64,0,21 | 6
+Deliveries,Quantity Delivered,int64,0,21 | 6
+Deliveries,Delivery Status,object,0,Delivered | Delivered
+Deliveries,Trip ID,object,0,TR0085 | TR0086
+Transport Providers,Provider ID,object,0,TP001 | TP002
+Transport Providers,Provider Name,object,0,Coastline Hauliers | SwiftMove Logistics
+Transport Providers,Base Town,object,0,Mombasa | Nairobi
+Transport Providers,Status,object,0,Active | Active
+Vehicles,Vehicle ID,object,0,VH001 | VH002
+Vehicles,Provider ID,object,0,TP001 | TP002
+Vehicles,Registration (fictional),object,0,KD219Z | KD928X
+Vehicles,Vehicle Type,object,0,Van | 5-Tonne Truck
+Vehicles,Capacity (Tonnes),int64,0,5 | 2
+Vehicles,Status,object,0,Active | Maintenance
+Routes,Route ID,object,0,RT001 | RT002
+Routes,Route Name,object,0,Mombasa Regional Route | Kilifi Regional Route
+Routes,Region,object,0,Coast | Coast
+Routes,District,object,0,Mombasa | Kilifi
+Routes,Estimated Distance (KM),int64,0,154 | 311
+Transport Trips,Trip ID,object,0,TR0001 | TR0002
+Transport Trips,Vehicle ID,object,0,VH004 | VH007
+Transport Trips,Provider ID,object,0,TP004 | TP002
+Transport Trips,Route ID,object,0,RT001 | RT002
+Transport Trips,Route Name,object,0,Mombasa Regional Route | Kilifi Regional Route
+Transport Trips,Travel Date,datetime64[ns],0,2025-10-22 | 2025-06-04
+Transport Trips,Region,object,0,Coast | Coast
+Transport Trips,District,object,0,Mombasa | Kilifi
+Transport Trips,Distance (KM),float64,0,153.7 | 374.5
+Transport Trips,Quantity Transported (Units),int64,0,1324 | 1452
+Transport Trips,Fuel Cost (KES),float64,0,3835.25 | 8497.88
+Transport Trips,Other Transport Cost (KES),float64,0,3220.88 | 5298.03
+Transport Trips,Total Transport Cost (KES),float64,0,7056.13 | 13795.91
+Monthly Budget,Budget ID,object,0,BDG001 | BDG002
+Monthly Budget,Financial Year,int64,0,2025 | 2025
+Monthly Budget,Month,object,0,January | January
+Monthly Budget,Cost Category,object,0,Procurement | Transport
+Monthly Budget,Budget Amount (KES),float64,0,238123.11 | 86577.81
+Operating Expenses,Expense ID,object,0,EXP0001 | EXP0002
+Operating Expenses,Expense Date,datetime64[ns],0,2025-01-06 | 2025-01-23
+Operating Expenses,Financial Year,int64,0,2025 | 2025
+Operating Expenses,Month,object,0,January | January
+Operating Expenses,Cost Category,object,0,Procurement | Field Operations
+Operating Expenses,Description,object,0,Office operations | Warehouse rent and utilities
+Operating Expenses,Actual Amount (KES),float64,0,39212.6 | 10491.57
+Operating Expenses,Payment Status,object,0,Approved | Pending
+Operating Expenses,Voucher Reference,object,0,VCH-00001 | VCH-00002
+Demand Forecast,Forecast ID,object,0,FC0001 | FC0002
+Demand Forecast,Product ID,object,0,PR001 | PR001
+Demand Forecast,Product Name,object,0,Solar Home System 20W | Solar Home System 20W
+Demand Forecast,Month,object,0,January | February
+Demand Forecast,Region,object,0,Nairobi | Rift Valley
+Demand Forecast,Historical Demand,int64,0,112 | 49
+Demand Forecast,Forecast Demand,int64,0,125 | 45
+Demand Forecast,Actual Demand,int64,0,112 | 52
+Demand Forecast,Forecast Error (%),float64,0,10.4 | 15.6
+Stock Counts,Count ID,object,0,SC0001 | SC0002
+Stock Counts,Count Date,datetime64[ns],0,2025-02-24 | 2025-09-15
+Stock Counts,Product ID,object,0,PR004 | PR007
+Stock Counts,Product Name,object,0,Solar Panel 50W | LED Bulb 5W
+Stock Counts,Warehouse ID,object,0,WH003 | WH001
+Stock Counts,Warehouse Name,object,0,Kisumu Regional Store | Mombasa Main Warehouse
+Stock Counts,Book Quantity,int64,0,57 | 76
+Stock Counts,Physical Quantity,int64,0,58 | 70
+Stock Counts,Variance,int64,0,1 | -6
+Stock Counts,Count Result,object,0,Within Tolerance | Investigate
+Supplier Scorecard,Supplier ID,object,0,SUP001 | SUP002
+Supplier Scorecard,Supplier Name,object,0,Coastline Energy Traders | SolarPro Distributors
+Supplier Scorecard,Number of POs,int64,0,9 | 9
+Supplier Scorecard,Total PO Spend (KES),float64,0,5182539.81 | 3670375.01
+Supplier Scorecard,On-Time Delivery (%),float64,0,28.6 | 44.4
+Supplier Scorecard,Average Lead Time (Days),float64,0,20.0 | 14.7

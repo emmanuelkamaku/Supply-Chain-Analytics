@@ -1,0 +1,17 @@
+child_table,child_column,parent_table,parent_column,orphan_count
+Purchase Orders,Supplier ID,Suppliers,Supplier ID,0
+Purchase Orders,Warehouse ID,Warehouses,Warehouse ID,0
+PO Lines,PO Number,Purchase Orders,PO Number,0
+PO Lines,Product ID,Products,Product ID,0
+Inventory Movements,Product ID,Products,Product ID,0
+Inventory Movements,Warehouse ID,Warehouses,Warehouse ID,0
+Customer Orders,Product ID,Products,Product ID,0
+Deliveries,Order ID,Customer Orders,Order ID,0
+Deliveries,Product ID,Products,Product ID,0
+Deliveries,Trip ID,Transport Trips,Trip ID,0
+Vehicles,Provider ID,Transport Providers,Provider ID,0
+Transport Trips,Vehicle ID,Vehicles,Vehicle ID,0
+Transport Trips,Provider ID,Transport Providers,Provider ID,0
+Transport Trips,Route ID,Routes,Route ID,0
+Stock Counts,Product ID,Products,Product ID,0
+Stock Counts,Warehouse ID,Warehouses,Warehouse ID,0

@@ -1,0 +1,21 @@
+Product ID,Product Name,periods,forecast_units,actual_units,mean_absolute_error,mape_pct
+PR020,LED Tube Light 18W,12,1150,1014,15.5,19.25
+PR011,LPG Stove Single Burner,12,1151,1215,17.33,18.82
+PR006,Rechargeable Battery 12V,12,1123,1219,17.5,18.68
+PR008,LED Bulb 9W,12,1084,1007,16.08,18.67
+PR007,LED Bulb 5W,12,1164,1256,17.5,16.7
+PR018,Solar Lantern Battery,12,1184,1062,12.67,16.63
+PR010,Institutional Cookstove,12,1016,1052,10.5,13.99
+PR003,Solar Lantern,12,1326,1221,13.75,13.84
+PR012,LPG Hose & Regulator Set,12,1176,1184,13.5,13.75
+PR002,Solar Home System 40W,12,1250,1369,15.08,13.45
+PR005,Solar Panel 100W,12,1490,1591,15.58,13.06
+PR001,Solar Home System 20W,12,1017,1004,9.42,12.76
+PR013,USB Charging Cable,12,1147,1139,11.83,12.56
+PR017,Cookstove Spare Parts Kit,12,1195,1181,13.5,12.26
+PR016,Solar Mounting Kit,12,988,925,10.42,11.77
+PR014,Charge Controller 10A,12,997,1097,11.67,11.02
+PR009,Improved Cookstove,12,1104,1148,9.33,10.39
+PR004,Solar Panel 50W,12,1060,1085,8.58,10.23
+PR015,Inverter 500W,12,979,957,7.5,9.77
+PR019,Solar Home System 60W,12,891,927,5.67,9.65

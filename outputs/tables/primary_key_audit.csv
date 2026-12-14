@@ -1,0 +1,17 @@
+table,primary_key,null_key_count,duplicate_key_count
+Suppliers,Supplier ID,0,0
+Products,Product ID,0,0
+Warehouses,Warehouse ID,0,0
+Purchase Orders,PO Number,0,0
+PO Lines,PO Line ID,0,0
+Inventory Movements,Movement ID,0,0
+Customer Orders,Order ID,0,0
+Deliveries,Delivery ID,0,0
+Transport Providers,Provider ID,0,0
+Vehicles,Vehicle ID,0,0
+Routes,Route ID,0,0
+Transport Trips,Trip ID,0,0
+Monthly Budget,Budget ID,0,0
+Operating Expenses,Expense ID,0,0
+Demand Forecast,Forecast ID,0,0
+Stock Counts,Count ID,0,0

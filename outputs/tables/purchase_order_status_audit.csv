@@ -1,0 +1,4 @@
+PO Status,purchase_orders,actual_delivery_dates,Status-Date Exception
+Partially Received,10,10,No exception detected by this check
+Pending,10,10,Pending status has actual delivery date; review status
+Received,80,80,No exception detected by this check

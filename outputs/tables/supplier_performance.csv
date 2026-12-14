@@ -1,0 +1,13 @@
+Supplier ID,Supplier Name,purchase_orders,procurement_spend_kes,orders_with_actual_date,on_time_rate_pct,average_delay_days,spend_share_pct
+SUP004,Green Flame Supplies,9,5606589.8100000005,9,0.0,4.3,11.3
+SUP001,Coastline Energy Traders,9,5182539.8100000005,7,28.6,2.0,10.4
+SUP003,East Africa Components,9,4992234.78,8,75.0,0.1,10.1
+SUP011,Lake Region Industrial Supply,8,4595536.63,6,33.3,0.3,9.3
+SUP008,EcoPower Solutions,8,4391216.63,8,62.5,1.8,8.8
+SUP007,Reliable Hardware & Energy,8,4226378.720000001,6,50.0,0.7,8.5
+SUP006,Mwangaza Wholesale,8,3960575.36,8,25.0,2.9,8.0
+SUP002,SolarPro Distributors,9,3670375.01,9,44.4,2.7,7.4
+SUP012,Jua Kali Solar Components,8,3566193.12,8,37.5,3.2,7.2
+SUP009,Sunrise Appliance Suppliers,8,3414741.37,6,16.7,1.8,6.9
+SUP005,BrightHome Technologies,8,3194510.66,7,71.4,0.3,6.4
+SUP010,Clean Cooking Products Ltd,8,2819518.86,8,75.0,0.6,5.7
